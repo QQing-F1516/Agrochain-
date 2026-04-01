@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>产品展示 - 区块链溯源商城</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="https://unpkg.com/swiper@8/swiper-bundle.min.css" />
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+  <style>
+    /* 确保所有产品卡片高度一致 */
+    .product-grid .card {
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      margin-bottom: 0;
+      /* 移除底部间距 */
+    }
+
+    .product-grid .card-img {
+      height: 200px;
+      /* 统一图片高度 */
+      object-fit: cover;
+      width: 100%;
+      /* 确保宽度也统一 */
+    }
+
+    .product-grid .card-body {
+      flex: 1;
+      /* 让卡片内容区域自动填充剩余高度 */
+      display: flex;
+      flex-direction: column;
+      padding: 15px;
+      /* 统一内边距 */
+    }
+
+    .product-grid .card-title {
+      font-size: 16px;
+      /* 统一标题大小 */
+      height: 24px;
+      /* 固定标题高度 */
+      overflow: hidden;
+      /* 超出部分隐藏 */
+      margin-bottom: 10px;
+      /* 统一底部间距 */
+    }
+
+    .product-grid .card-text {
+      flex-grow: 1;
+      /* 让描述文本区域自动填充可用空间 */
+      margin-bottom: 15px;
+      font-size: 14px;
+      /* 统一描述文字大小 */
+      color: #666;
+      /* 统一描述文字颜色 */
+      line-height: 1.4;
+      /* 统一行高 */
+      height: 40px;
+      /* 固定描述文本高度，大约2-3行文字 */
+      overflow: hidden;
+      /* 超出部分隐藏 */
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+      gap: 25px;
+      margin-top: 0;
+    }
+
+    /* 价格筛选区域样式 */
+    .price-filter {
+      background-color: #fff;
+      border-radius: 8px;
+      padding: 20px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      margin-bottom: 20px;
+    }
+
+    .product-words {
+      color: rgb(241, 89, 29);
+    }
+
+    /* 确保所有产品卡片高度一致 */
+    .product-grid .card {
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      margin-bottom: 0;
+      /* 移除底部间距 */
+    }
+
+    .product-grid .card-img {
+      height: 200px;
+      /* 统一图片高度 */
+      object-fit: cover;
+      width: 100%;
+      /* 确保宽度也统一 */
+    }
+
+    .product-grid .card-body {
+      flex: 1;
+      /* 让卡片内容区域自动填充剩余高度 */
+      display: flex;
+      flex-direction: column;
+      padding: 15px;
+      /* 统一内边距 */
+    }
+
+    .product-grid .card-title {
+      font-size: 16px;
+      /* 统一标题大小 */
+      height: 24px;
+      /* 固定标题高度 */
+      overflow: hidden;
+      /* 超出部分隐藏 */
+      margin-bottom: 10px;
+      /* 统一底部间距 */
+    }
+
+    .product-grid .card-text {
+      flex-grow: 1;
+      /* 让描述文本区域自动填充可用空间 */
+      margin-bottom: 15px;
+      font-size: 14px;
+      /* 统一描述文字大小 */
+      color: #666;
+      /* 统一描述文字颜色 */
+      line-height: 1.4;
+      /* 统一行高 */
+      height: 40px;
+      /* 固定描述文本高度，大约2-3行文字 */
+      overflow: hidden;
+      /* 超出部分隐藏 */
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+      gap: 25px;
+      margin-top: 0;
+    }
+
+    /* 价格筛选区域样式 */
+    .price-filter {
+      background-color: #fff;
+      border-radius: 8px;
+      padding: 20px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      margin-bottom: 20px;
+    }
+
+    .product-words {
+      color: rgb(241, 89, 29);
+    }
+
+    .aboutxgll {
+      height: 510px;
+      position: relative;
+    }
+
+    /* 轮播图内容样式 */
+    .carousel {
+      height: 100%;
+    }
+
+    .carousel-inner {
+      height: 100%;
+    }
+
+    .carousel-item {
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .carousel-img {
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* Swiper轮播图样式 */
+    .swiper {
+      width: 100%;
+      height: 430px;
+      border-radius: 8px;
+    }
+    
+    .swiper-slide img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    
+    .swiper-button-next, .swiper-button-prev {
+      color: white;
+      background: rgba(0, 0, 0, 0.3);
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    
+    .swiper-button-next:after, .swiper-button-prev:after {
+      font-size: 20px;
+    }
+    
+    .swiper-pagination-bullet {
+      width: 10px;
+      height: 10px;
+      opacity: 0.7;
+      background: white;
+    }
+    
+    .swiper-pagination-bullet-active {
+      background: #5a8f7b;
+      opacity: 1;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- 导航栏 -->
+  <nav class="navbar">
+    <div class="container navbar-container" style="display: flex; justify-content: space-between;align-items: center;">
+      <div style="display: flex; align-items: center;">
+        <img src="../img/8bd148c84effb7d8b223d0b25785890.png" class="w-122"
+          style="height: 46px; object-fit: cover; margin-right: 5px;" alt="syxy">
+        <a href="home.html" class="navbar-logo">Agrochain农业链</a>
+      </div>
+      <div class="navbar-links">
+        <a href="home.html" class="navbar-link">首页</a>
+        <a href="products.html" class="navbar-link">产品展示</a>
+        <a href="blockchain-trace.html" class="navbar-link">溯源系统</a>
+        <a href="about.html" class="navbar-link">关于我们</a>
+      </div>
+      <div class="navbar-actions">
+        <a href="cart.html" class="navbar-link1"><i class="ri-shopping-cart-2-line"></i> 购物车</a>
+        <a href="wallet.html" class="navbar-link"><i class="ri-wallet-3-line"></i> 我的钱包</a>
+        <a href="user.html" class="navbar-link"><i class="ri-user-3-line"></i> 个人中心</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 页面标题 -->
+  <div class="container mt-4">
+    <div class="row">
+      <div class="col-12">
+        <h1 class="fw-bold mb-0">链源臻品</h1>
+        <p class="text-muted">溯源科技见证品质</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 筛选器和搜索 -->
+  <div class="container mt-4">
+    <div class="card p-3">
+      <div class="row g-3">
+        <div class="col-md-4">
+          <div class="input-group">
+            <span class="input-group-text bg-white"><i class="ri-search-line"></i></span>
+            <input type="text" class="form-control border-start-0" placeholder="搜索产品...">
+          </div>
+        </div>
+        <div class="col-md-3">
+          <select class="form-select">
+            <option selected>产品分类</option>
+            <option>水果</option>
+            <option>干果</option>
+            <option>粮食</option>
+            <option>谷物</option>
+          </select>
+        </div>
+        <div class="col-md-3">
+          <select class="form-select">
+            <option selected>价格排序</option>
+            <option>价格从低到高</option>
+            <option>价格从高到低</option>
+            <option>最新上架</option>
+            <option>销量优先</option>
+          </select>
+        </div>
+        <div class="col-md-2">
+          <button class="btn btn-primary w-100">筛选</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 产品展示 -->
+  <div class="container mt-4">
+    <div class="row">
+      <!-- 左侧筛选栏 -->
+      <div class="col-md-3">
+        <div class="card p-3 mb-4">
+          <h5 class="fw-bold mb-3">价格区间</h5>
+          <div class="mb-3">
+            <div class="d-flex justify-content-between mb-2">
+              <span>¥0</span>
+              <span>¥500+</span>
+            </div>
+            <input type="range" class="form-range" min="0" max="500" step="50">
+          </div>
+          <div class="row g-2">
+            <div class="col-6">
+              <input type="number" class="form-control" placeholder="最低价">
+            </div>
+            <div class="col-6">
+              <input type="number" class="form-control" placeholder="最高价">
+            </div>
+          </div>
+        </div>
+
+        <div class="card p-3 mb-4">
+          <h5 class="fw-bold mb-3">溯源认证</h5>
+          <div class="form-check mb-2">
+            <input class="form-check-input" type="checkbox" id="verified" checked>
+            <label class="form-check-label" for="verified">
+              区块链认证
+            </label>
+          </div>
+          <div class="form-check mb-2">
+            <input class="form-check-input" type="checkbox" id="organic" checked>
+            <label class="form-check-label" for="organic">
+              官方认证
+            </label>
+          </div>
+          <div class="form-check">
+            <input class="form-check-input" type="checkbox" id="limited">
+            <label class="form-check-label" for="limited">
+              限量版
+            </label>
+          </div>
+        </div>
+
+        <!-- 产品评分 -->
+        <div class="card p-3 mb-4">
+          <h5 class="fw-bold mb-3">产品评分</h5>
+          <div class="form-check mb-2">
+            <input class="form-check-input" type="radio" name="rating" id="five-star" checked>
+            <label class="form-check-label" for="five-star">
+              <div class="text-warning">
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+              </div>
+            </label>
+          </div>
+          <div class="form-check mb-2">
+            <input class="form-check-input" type="radio" name="rating" id="four-star">
+            <label class="form-check-label" for="four-star">
+              <div class="text-warning">
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-line"></i>
+              </div>
+              及以上
+            </label>
+          </div>
+          <div class="form-check">
+            <input class="form-check-input" type="radio" name="rating" id="all-ratings">
+            <label class="form-check-label" for="all-ratings">
+              显示所有评分
+            </label>
+          </div>
+        </div>
+
+        <!-- 产品信息 -->
+        <div class="card p-3 mb-4 aboutxgll">
+          <h5 class="fw-bold mb-3">热销商品</h5>
+          
+          <!-- Swiper轮播图 -->
+          <div class="swiper" id="xgllSwiper">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <img src="../img/轮播图1.jpg" alt="轮播图1.jpg" title="轮播图1.jpg" />
+              </div>
+              <div class="swiper-slide">
+                <img src="../img/轮播图2.jpg" alt="轮播图2.jpg" title="轮播图2.jpg" />
+              </div>
+              <div class="swiper-slide">
+                <img src="../img/轮播图3.jpg" alt="轮播图3.jpg" title="轮播图3.jpg" />
+              </div>
+            </div>
+            
+            <!-- 分页器 -->
+            <div class="swiper-pagination"></div>
+            
+            <!-- 导航按钮 -->
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 右侧产品列表 -->
+      <div class="col-md-9">
+        <div class="product-grid">
+          <!-- 产品1 -->
+          <div class="card">
+            <div style="position: relative;">
+              <span class="blockchain-badge"
+                style="position: absolute; top: 10px; left: 10px; color:  rgb(241, 89, 29);">
+                <i class="ri-link-m product-words"></i> 区块链认证
+              </span>
+              <img src="../img/产品1.jpg" alt="1.png" class="card-img">
+            </div>
+            <div class="card-body">
+              <h5 class="card-title">黄金百香果</h5>
+              <p class="card-text">大自然之果‘口感之魂’匠心之选</p>
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="fw-bold text-primary">¥30.00</span>
+                <a href="product-detail.html" class="btn btn-sm btn-outline">查看详情</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- 产品2 -->
+          <div class="card">
+            <div style="position: relative;">
+              <span class="blockchain-badge"
+                style="position: absolute; top: 10px; left: 10px; color:  rgb(241, 89, 29);">
+                <i class="ri-link-m product-words"></i> 区块链认证
+              </span>
+              <img src="../img/产品2.jpg" alt="2.png"  class="card-img">
+            </div>
+            <div class="card-body">
+              <h5 class="card-title">沂蒙山珍礼盒</h5>
+              <p class="card-text">山区直采，精挑细选，送礼有品质</p>
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="fw-bold text-primary">¥79.00</span>
+                <a href="product-detail.html" class="btn btn-sm btn-outline">查看详情</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- 产品3 -->
+          <div class="card">
+            <div style="position: relative;">
+              <span class="blockchain-badge"
+                style="position: absolute; top: 10px; left: 10px; color:  rgb(241, 89, 29);">
+                <i class="ri-link-m product-words"></i> 区块链认证
+              </span>
+              <img src="../img/产品3.jpg" alt="3.jpg"  class="card-img">
+            </div>
+            <div class="card-body">
+              <h5 class="card-title">鸡油黄鲜菌菇</h5>
+              <p class="card-text">新鲜采摘，产地直供，味道鲜美，营养丰富</p>
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="fw-bold text-primary">¥49.00</span>
+                <a href="product-detail.html" class="btn btn-sm btn-outline">查看详情</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- 产品4 -->
+          <div class="card">
+            <div style="position: relative;">
+              <span class="blockchain-badge"
+                style="position: absolute; top: 10px; left: 10px; color:  rgb(241, 89, 29);">
+                <i class="ri-link-m product-words"></i> 区块链认证
+              </span>
+              <img src="../img/产品4.jpg" alt="4.jpg"  class="card-img">
+            </div>
+            <div class="card-body">
+              <h5 class="card-title">山竹</h5>
+              <p class="card-text">香甜柔软，水润白嫩，一口爆汁</p>
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="fw-bold text-primary">¥45.00</span>
+                <a href="product-detail.html" class="btn btn-sm btn-outline">查看详情</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- 产品5 -->
+          <div class="card">
+            <div style="position: relative;">
+              <span class="blockchain-badge"
+                style="position: absolute; top: 10px; left: 10px; color:  rgb(241, 89, 29);">
+                <i class="ri-link-m product-words"></i> 区块链认证
+              </span>
+              <img src="../img/产品5.jpg" alt="5.jpg"  class="card-img">
+            </div>
+            <div class="card-body">
+              <h5 class="card-title">黄金苹果</h5>
+              <p class="card-text">一束阳光带来的新鲜美味，果肉多汁而香甜</p>
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="fw-bold text-primary">¥57.00</span>
+                <a href="product-detail.html" class="btn btn-sm btn-outline">查看详情</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- 产品6 -->
+          <div class="card">
+            <div style="position: relative;">
+              <span class="blockchain-badge"
+                style="position: absolute; top: 10px; left: 10px; color:  rgb(241, 89, 29);">
+                <i class="ri-link-m product-words"></i> 区块链认证
+              </span>
+              <img src="../img/产品6.jpg" alt="6.png"  class="card-img">
+            </div>
+            <div class="card-body">
+              <h5 class="card-title">农家土鸡蛋</h5>
+              <p class="card-text">颗颗精选，给您乡间的美味</p>
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="fw-bold text-primary">¥12.00</span>
+                <a href="product-detail.html" class="btn btn-sm btn-outline">查看详情</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- 产品7 -->
+          <div class="card">
+            <div style="position: relative;">
+              <span class="blockchain-badge"
+                style="position: absolute; top: 10px; left: 10px; color:  rgb(241, 89, 29);">
+                <i class="ri-link-m product-words"></i> 区块链认证
+              </span>
+              <img src="../img/产品7.jpg" alt="7.png"  class="card-img">
+            </div>
+            <div class="card-body">
+              <h5 class="card-title">地瓜</h5>
+              <p class="card-text">粉糯香甜，无丝无筋，甜而不腻</p>
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="fw-bold text-primary">¥45.00</span>
+                <a href="product-detail.html" class="btn btn-sm btn-outline">查看详情</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- 产品8 -->
+          <div class="card">
+            <div style="position: relative;">
+              <span class="blockchain-badge"
+                style="position: absolute; top: 10px; left: 10px; color:  rgb(241, 89, 29);">
+                <i class="ri-link-m product-words"></i> 区块链认证
+              </span>
+              <img src="../img/产品8.jpg" alt="8.jpg"   class="card-img">
+            </div>
+            <div class="card-body">
+              <h5 class="card-title">大同干黄花菜</h5>
+              <p class="card-text">无硫熏无添加，自然晾晒</p>
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="fw-bold text-primary">¥49.00</span>
+                <a href="product-detail.html" class="btn btn-sm btn-outline">查看详情</a>
+              </div>
+            </div>
+          </div>
+          <!-- 产品9 -->
+          <div class="card">
+            <div style="position: relative;">
+              <span class="blockchain-badge"
+                style="position: absolute; top: 10px; left: 10px; color:  rgb(241, 89, 29);">
+                <i class="ri-link-m product-words"></i> 区块链认证
+              </span>
+              <img src="../img/产品9.jpg" alt="9.jpg"  class="card-img">
+            </div>
+            <div class="card-body">
+              <h5 class="card-title">崂山绿茶</h5>
+              <p class="card-text">木炭烘焙，有独特的鲜香茶气</p>
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="fw-bold text-primary">¥56.00</span>
+                <a href="product-detail.html" class="btn btn-sm btn-outline">查看详情</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- 分页 -->
+      <div class="d-flex justify-content-center mt-5">
+        <nav aria-label="Page navigation">
+          <ul class="pagination">
+            <li class="page-item disabled">
+              <a class="page-link" href="#" aria-label="Previous">
+                <span aria-hidden="true">&laquo;</span>
+              </a>
+            </li>
+            <li class="page-item active"><a class="page-link" href="#">1</a></li>
+            <li class="page-item"><a class="page-link" href="#">2</a></li>
+            <li class="page-item"><a class="page-link" href="#">3</a></li>
+            <li class="page-item">
+              <a class="page-link" href="#" aria-label="Next">
+                <span aria-hidden="true">&raquo;</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </div>
+
+  <!-- 页脚 -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-section">
+        <h3>区块链商城</h3>
+        <p>本商城依托区块链技术，构建透明、可信的购物生态，保障交易安全、高效执行，为您带来全新、放心的购物体验。</p>
+        <div class="mt-3">
+          <a href="#" class="text-white me-3"><i class="ri-wechat-line"></i></a>
+          <a href="#" class="text-white me-3"><i class="ri-weibo-line"></i></a>
+          <a href="#" class="text-white me-3"><i class="ri-instagram-line"></i></a>
+          <a href="#" class="text-white"><i class="ri-twitter-x-line"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-section">
+        <h3>快速链接</h3>
+        <ul class="footer-links">
+          <li><a href="home.html">首页</a></li>
+          <li><a href="products.html">产品展示</a></li>
+          <li><a href="blockchain-trace.html">溯源系统</a></li>
+          <li><a href="about.html">关于我们</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>客户服务</h3>
+        <ul class="footer-links">
+          <li><a href="#">购买指南</a></li>
+          <li><a href="#">配送方式</a></li>
+          <li><a href="#">支付方式</a></li>
+          <li><a href="#">售后服务</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>联系我们</h3>
+        <ul class="footer-links">
+          <li><i class="ri-map-pin-line me-2"></i> 海南省三亚市</li>
+          <li><i class="ri-phone-line me-2"></i> 400-123-4567</li>
+          <li><i class="ri-mail-line me-2"></i> contact@zanglitrace.com</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="copyright">
+        <p>© 2025 Agrochain农业链 版权所有 | 基于区块链技术的农产品交易平台</p>
+      </div>
+    </div>
+  </footer>
+  
+  <!-- 添加Swiper JS -->
+  <script src="https://unpkg.com/swiper@8/swiper-bundle.min.js"></script>
+
+  <!-- 初始化Swiper -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      var swiper = new Swiper("#xgllSwiper", {
+        // 自动播放
+        autoplay: {
+          delay: 3000,
+          disableOnInteraction: false,
+        },
+        // 循环模式
+        loop: true,
+        // 分页器
+        pagination: {
+          el: ".swiper-pagination",
+          clickable: true,
+        },
+        // 导航按钮
+        navigation: {
+          nextEl: ".swiper-button-next",
+          prevEl: ".swiper-button-prev",
+        },
+      });
+    });
+  </script>
+</body>
+
+</html>

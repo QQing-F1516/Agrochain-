@@ -1,0 +1,824 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>关于我们 - 三亚农产品交易商城</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <style>
+    /* .aboutus{
+      background: url('https://www.helloimg.com/i/2025/03/28/67e684eacf3fa.jpg') center center no-repeat;
+      background-size: 100% 100%;
+    } */
+
+    .card-zz {
+      background: url("https://www.helloimg.com/i/2025/03/30/67e81915dc965.jpg") no-repeat center center / cover;
+      position: relative;
+    }
+
+    .card-zz::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.5);
+      /* 黑色蒙层，透明度50% */
+      z-index: 1;
+      /* 确保蒙层在文字之下 */
+    }
+
+    .card-zz .card-body {
+      position: relative;
+      z-index: 2;
+      /* 确保文字在蒙层之上 */
+    }
+
+    .card-zz2 {
+      background: url("https://www.helloimg.com/i/2025/03/30/67e81915055ab.jpg") no-repeat center center / cover;
+      position: relative;
+    }
+
+    .card-zz2::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.5);
+      /* 黑色蒙层，透明度50% */
+      z-index: 1;
+      /* 确保蒙层在文字之下 */
+    }
+
+    .card-zz2 .card-body {
+      position: relative;
+      z-index: 2;
+      /* 确保文字在蒙层之上 */
+    }
+
+    .card-zz3 {
+      background: url("https://www.helloimg.com/i/2025/03/30/67e8191744919.jpg") no-repeat center center / cover;
+      position: relative;
+    }
+
+    .card-zz3::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.5);
+      /* 黑色蒙层，透明度50% */
+      z-index: 1;
+      /* 确保蒙层在文字之下 */
+    }
+
+    .card-zz3 .card-body {
+      position: relative;
+      z-index: 2;
+      /* 确保文字在蒙层之上 */
+    }
+
+    .word-zz {
+      color: white;
+    }
+
+    .word-page {
+      color: white;
+      font-size: 15px;
+    }
+
+    .team-layout .col-md-4 {
+      flex: 0 0 auto;
+      width: 33.33333%;
+    }
+
+    .team-layout .second-row {
+      display: flex;
+      justify-content: center;
+    }
+
+    .team-layout .second-row .col-md-3 {
+      flex: 0 0 auto;
+      width: 33.33333%;
+      margin: 0 10px;
+    }
+
+    .aboutus {
+      font-family: '黑体', Helvetica, sans-serif;
+      font-size: 40px;
+    }
+
+    .logo-zl {
+      font-family: '宋体', Helvetica, sans-serif;
+      font-size: 25px;
+    }
+
+    .presentation {
+      background: url("https://www.helloimg.com/i/2025/03/29/67e7f09d5c3b0.jpg");
+      /* background-color: white; */
+      width: 570px;
+      height: 356px;
+      border-radius: 14px;
+      /* margin-left: 10px; */
+    }
+
+    .presentation-team {
+      margin-top: 22px;
+      /* margin-left: 77px; */
+      color: #444444;
+    }
+
+    .presentation-words {
+      text-indent: 2em;
+      /* margin-left: 82px; */
+      color: #333333;
+      font-family: "PingFang SC", "Helvetica Neue";
+    }
+
+    .hexin {
+      width: 520px;
+      height: 550px;
+      margin-top: 7px;
+    }
+
+    .center-worth {
+      background-color: rgb(240, 244, 245);
+      width: 618px;
+      height: 560px;
+      margin-left: -40px;
+      border-radius: 3px;
+    }
+
+    .hexinworth {
+      margin-top: 24px;
+    }
+
+    .hexin-page {
+      margin-bottom: 6px;
+    }
+
+    .recognition-qk {
+      width: 590px;
+      height: 1036px;
+    }
+
+    .recognition-kp {
+      /* width: 565px; */
+      /* height: 620px; */
+    }
+
+    .recognition-kp1 {
+      /* width: 590px; */
+      /* height: 495px; */
+      margin-top: 24px;
+    }
+
+    /* .plant {
+        height: 105px;
+      } */
+
+    .techonology-u {
+      width: 590px;
+      height: 1000px;
+      background-color: rgb(238, 244, 245);
+      border-radius: 3px;
+
+    }
+
+    .techonology-w {
+      margin-top: 18px;
+    }
+
+    .img-zl {
+      height: 143px;
+      width: 191px;
+      margin-top: 2px;
+      border-radius: 3px;
+    }
+
+    .img-zl2 {
+      height: 186px;
+      width: 272px;
+      margin-top: 22px;
+      border-radius: 3px;
+    }
+
+    .img-zl3 {
+      height: 186px;
+      width: 290px;
+      margin-top: 22px;
+      border-radius: 3px;
+    }
+
+    .img-zl4 {
+      height: 143px;
+      width: 185px;
+      margin-top: 2px;
+      border-radius: 3px;
+    }
+
+    .img-zl5 {
+      height: 143px;
+      width: 182px;
+      margin-top: 2px;
+      border-radius: 3px;
+    }
+
+    .contactus {
+      background: url("https://www.helloimg.com/i/2025/03/30/67e8224be1c6b.jpg") no-repeat center center / cover;
+      position: relative;
+      /* 确保伪元素可以相对于此元素定位 */
+      width: 560px;
+    }
+
+    .contactus::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.5);
+      /* 黑色蒙层，透明度50% */
+      z-index: 1;
+      /* 确保蒙层在文字之下 */
+    }
+
+    .contactus .card-body {
+      position: relative;
+      z-index: 2;
+      /* 确保文字在蒙层之上 */
+    }
+
+    .word-contact {
+      color: white;
+      font-size: 20px;
+      margin-top: 7px;
+    }
+
+    .message {
+      margin-right: -24px
+    }
+
+    .asd-ltb {
+      margin-top: 12rem !important;
+    }
+    .js-ltb-con {
+      justify-content: center !important;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- 导航栏 -->
+  <nav class="navbar">
+    <div class="container navbar-container" style="display: flex; justify-content: space-between;align-items: center;">
+      <div style="display: flex; align-items: center;">
+        <img src="../img/8bd148c84effb7d8b223d0b25785890.png" class="w-122"
+          style="height: 46px; object-fit: cover; margin-right: 5px;" alt="syxy">
+        <a href="home.html" class="navbar-logo">Agrochain农业链</a>
+      </div>
+      <div class="navbar-links">
+        <a href="home.html" class="navbar-link">首页</a>
+        <a href="products.html" class="navbar-link">产品展示</a>
+        <a href="blockchain-trace.html" class="navbar-link">溯源系统</a>
+        <a href="about.html" class="navbar-link">关于我们</a>
+      </div>
+      <div class="navbar-actions">
+        <a href="cart.html" class="navbar-link1"><i class="ri-shopping-cart-2-line"></i> 购物车</a>
+        <a href="wallet.html" class="navbar-link"><i class="ri-wallet-3-line"></i> 我的钱包</a>
+        <a href="user.html" class="navbar-link"><i class="ri-user-3-line"></i> 个人中心</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 页面标题 -->
+  <div class="container mt-4">
+    <div class="row bac-our">
+      <div class="col-12 text-center">
+        <h1 class="fw-bold mb-0 aboutus">关于我们</h1>
+        <p class="text-muted mb-5 aboutus-qk">用区块链技术连接产地与餐桌，让每一个农产品都有故事</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 公司简介 -->
+  <div class="container mt-3 container-bj">
+    <div class="row align-items-center mb-5 js-ltb-con">
+      <div class="col-md-6 presentation">
+        <h2 class="fw-bold mb-4 presentation-team">平台制作团队介绍</h2>
+        <p class="presentation-words">构建农产品交易新范式”这一命题，核心在于利用区块链技术（即“农业链”）的特性，重塑农产品交易流程，并将其深度融入精准扶贫体系，开创一种更高效、透明、公平和可持续的新模式。</p>
+        <p class="presentation-words">我们致力于将区块链技术应用于农产品交易领域，打造从种植到餐桌的全程可追溯体系，让消费者能够真实了解农产品的生长环境、采摘过程和物流运输等信息。</p>
+        <p class="presentation-words">我们是来自三亚学院的大二学生团队。怀着对科技与农业融合的热情，我们共同开发了“农业链助力精准扶贫”项目，致力于打造农产品全程可追溯体系 ,
+          用技术与创意为传统农业注入新的活力。</p>
+      </div>
+      <div class="col-md-6">
+        <img src="../img/1.png" class="img-fluid rounded-3 shadow "
+          alt="1">
+      </div>
+    </div>
+
+    <!-- 我们的故事 -->
+    <div class="row mb-5">
+      <div class="col-12 text-center mb-4">
+        <h2 class="fw-bold">我们的故事</h2>
+        <p class="text-muted w-75 mx-auto word-page">每一项事业的背后，都有一个感人的故事</p>
+      </div>
+
+      <div class="col-md-4 mb-4">
+        <div class="card h-100 card-zz">
+          <div class="card-body">
+            <div class="d-flex align-items-center mb-3">
+              <div class="trace-icon me-3">
+                <i class="ri-seedling-line"></i>
+              </div>
+              <h4 class="card-title m-0 word-zz">种子萌芽</h4>
+            </div>
+            <p class="card-text word-page">
+              2023年，我们团队负责人关注到农产品资源与农民的贫困现状形成鲜明对比，触动了他内心深处的责任感。他萌生了一个想法：用科技的力量为农民们创造更多价值。</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 mb-4">
+        <div class="card h-100 card-zz2">
+          <div class="card-body">
+            <div class="d-flex align-items-center mb-3">
+              <div class="trace-icon me-3">
+                <i class="ri-team-line"></i>
+              </div>
+              <h4 class="card-title m-0 word-zz">团队组建</h4>
+            </div>
+            <p class="card-text word-page">
+              2023年，团队发起人开始深入研究农产品的潜力，搜集了大量资料并编写了计划书。然而，由于种种原因，这个计划遗憾止步于2024年。但这并未让他停下脚步，而是为未来的突破埋下了伏笔。</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 mb-4">
+        <div class="card h-100 card-zz3">
+          <div class="card-body">
+            <div class="d-flex align-items-center mb-3">
+              <div class="trace-icon me-3">
+                <i class="ri-rocket-line"></i>
+              </div>
+              <h4 class="card-title m-0 word-zz">正式起航</h4>
+            </div>
+            <p class="card-text word-page">
+              而2025年，在一次偶然的交流中，团队负责人结识了五位区块链领域的专业同学。他们共同探讨如何将区块链技术应用于农产品交易领域，为农产品产业注入新的活力。这一年，团队正式启航，开启了科技赋能农业的新篇章。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 核心价值观 -->
+    <div class="row mb-5">
+      <div class="col-md-6">
+        <img src="../img/acb6e33713ceb7401e4f4bd3d6e4b93.jpg" class="img-fluid rounded-3 shadow hexin"
+          alt="我们的价值观">
+      </div>
+      <div class="col-md-6 center-worth">
+        <h2 class="fw-bold mb-4 hexinworth">核心价值观</h2>
+        <div class="d-flex mb-4 ">
+          <div class="me-3 fs-1 text-primary">01</div>
+          <div>
+            <h4>诚信透明</h4>
+            <p class="hexin-page">我们坚持诚信经营，通过区块链技术确保产品信息真实可靠，让消费者看得见、查得到。</p>
+          </div>
+        </div>
+        <div class="d-flex mb-4">
+          <div class="me-3 fs-1 text-primary">02</div>
+          <div>
+            <h4>品质至上</h4>
+            <p class="hexin-page">我们严格把控产品质量，从种植到加工全程采用高标准，确保每一个农产品都是精品。</p>
+          </div>
+        </div>
+        <div class="d-flex mb-4">
+          <div class="me-3 fs-1 text-primary">03</div>
+          <div>
+            <h4>科技赋能</h4>
+            <p class="hexin-page">我们相信科技能够改变农业，通过区块链、物联网等技术提升农产品价值，实现农民增收。</p>
+          </div>
+        </div>
+        <div class="d-flex">
+          <div class="me-3 fs-1 text-primary">04</div>
+          <div>
+            <h4>生态共赢</h4>
+            <p>我们致力于构建产业链生态，让种植户、加工商、销售商和消费者共同受益，实现多方共赢。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 我们的团队 -->
+    <div class="row mb-5 team-layout">
+      <div class="col-12 text-center mb-4">
+        <h2 class="fw-bold">我们的团队</h2>
+        <p class="text-muted w-75 mx-auto">一群有理想、有激情的年轻人，致力于改变传统农业</p>
+      </div>
+
+      <!-- 第一行三人 -->
+      <div class="col-md-4 mb-4">
+        <div class="card h-100 text-center">
+          <img src="../img/团队1.jpg"
+            class="card-img-top rounded-circle mx-auto mt-4" style="width: 120px; height: 120px;" alt="CEO">
+          <div class="card-body">
+            <h5 class="card-title">徐冰莹</h5>
+            <p class="text-muted mb-2">组员</p>
+            <p class="card-text small">负责计划书创建。</p>
+            <div class="d-flex justify-content-center mt-3">
+              <a href="#" class="text-muted me-2"><i class="ri-linkedin-fill"></i></a>
+              <a href="#" class="text-muted me-2"><i class="ri-twitter-fill"></i></a>
+              <a href="#" class="text-muted"><i class="ri-mail-line"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 mb-4">
+        <div class="card h-100 text-center">
+          <img src="../img/团队2.jpg"
+            class="card-img-top rounded-circle mx-auto mt-4" style="width: 120px; height: 120px;" alt="CTO">
+          <div class="card-body">
+            <h5 class="card-title">谢显欢</h5>
+            <p class="text-muted mb-2">组长</p>
+            <p class="card-text small">论文模块分配，协调工作，修改论文，网页制作修改</p>
+            <div class="d-flex justify-content-center mt-3">
+              <a href="#" class="text-muted me-2"><i class="ri-linkedin-fill"></i></a>
+              <a href="#" class="text-muted me-2"><i class="ri-twitter-fill"></i></a>
+              <a href="#" class="text-muted"><i class="ri-mail-line"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 mb-4">
+        <div class="card h-100 text-center">
+          <img src="../img/团队3.jpg"
+            class="card-img-top rounded-circle mx-auto mt-4" style="width: 120px; height: 120px;" alt="农业专家">
+          <div class="card-body">
+            <h5 class="card-title">杨鸣</h5>
+            <p class="text-muted mb-2">组员</p>
+            <p class="card-text small">编写论文，修改论文，网页制作修改</p>
+            <div class="d-flex justify-content-center mt-3">
+              <a href="#" class="text-muted me-2"><i class="ri-linkedin-fill"></i></a>
+              <a href="#" class="text-muted me-2"><i class="ri-twitter-fill"></i></a>
+              <a href="#" class="text-muted"><i class="ri-mail-line"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 第二行两人，居中显示 -->
+      <div class="second-row">
+        <div class="col-md-3 mb-4">
+          <div class="card h-100 text-center">
+            <img src="../img/团队4.jpg"
+              class="card-img-top rounded-circle mx-auto mt-4" style="width: 120px; height: 120px;" alt="市场总监">
+            <div class="card-body">
+              <h5 class="card-title">顾嘉鑫</h5>
+              <p class="text-muted mb-2">组员</p>
+              <p class="card-text small">编写论文，修改论文，网页制作修改</p>
+              <div class="d-flex justify-content-center mt-3">
+                <a href="#" class="text-muted me-2"><i class="ri-linkedin-fill"></i></a>
+                <a href="#" class="text-muted me-2"><i class="ri-twitter-fill"></i></a>
+                <a href="#" class="text-muted"><i class="ri-mail-line"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+        <div class="card h-100 text-center">
+          <img src="../img/团队5.jpg"
+            class="card-img-top rounded-circle mx-auto mt-4" style="width: 120px; height: 120px;" alt="CTO">
+          <div class="card-body">
+            <h5 class="card-title">樊青青</h5>
+            <p class="text-muted mb-2">组员</p>
+            <p class="card-text small">编写论文，修改论文，网页制作修改</p>
+            <div class="d-flex justify-content-center mt-3">
+              <a href="#" class="text-muted me-2"><i class="ri-linkedin-fill"></i></a>
+              <a href="#" class="text-muted me-2"><i class="ri-twitter-fill"></i></a>
+              <a href="#" class="text-muted"><i class="ri-mail-line"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+        <div class="col-md-3 mb-4">
+          <div class="card h-100 text-center">
+            <img src="../img/团队6.jpg"
+              class="card-img-top rounded-circle mx-auto mt-4" style="width: 120px; height: 120px;" alt="产品经理">
+            <div class="card-body">
+              <h5 class="card-title">文俊宇</h5>
+              <p class="text-muted mb-2">组员</p>
+              <p class="card-text small">编写论文，修改论文，网页制作修改</p>
+              <div class="d-flex justify-content-center mt-3">
+                <a href="#" class="text-muted me-2"><i class="ri-linkedin-fill"></i></a>
+                <a href="#" class="text-muted me-2"><i class="ri-twitter-fill"></i></a>
+                <a href="#" class="text-muted"><i class="ri-mail-line"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 区块链溯源技术 -->
+    <div class="row mb-5">
+      <div class="col-12 text-center mb-4">
+        <h2 class="fw-bold">我们的区块链溯源技术</h2>
+        <p class="text-muted w-75 mx-auto">透明、不可篡改、全程可追溯</p>
+      </div>
+
+      <div class="col-md-6 recognition-qk">
+        <div class="position-relative mb-4">
+          <div class="blockchain-badge position-absolute" style="position: absolute; top: 10px; left: 10px; color:  rgb(241, 89, 29);">
+            <i class="ri-link-m"></i> 区块链认证
+          </div>
+          <img src="../img/2.png" class="img-fluid rounded-3 shadow"
+            alt="区块链溯源技术">
+        </div>
+        <div class="browser-frame mb-4 recognition-kp">
+          <div class="browser-header">
+            <div class="browser-dots">
+              <div class="browser-dot dot-red"></div>
+              <div class="browser-dot dot-yellow"></div>
+              <div class="browser-dot dot-green"></div>
+            </div>
+            <div class="browser-address">https://zanglitrace.com/trace/0x7F9d8Fb3bf6c0ea52ca5c</div>
+          </div>
+          <div class="browser-content p-3">
+            <div class="blockchain-trace recognition-kp1">
+              <div class="trace-item plant">
+                <div class="trace-icon">
+                  <i class="ri-plant-line"></i>
+                </div>
+                <div class="trace-content">
+                  <div class="trace-title">种植阶段</div>
+                  <div class="trace-info">三亚市金沙镇农产品基地 · 海拔200米</div>
+                  <div class="trace-hash">0x7F9d8Fb3bf6c0ea52ca5c5B87c3D3268E6A4d70A</div>
+                </div>
+              </div>
+              <div class="trace-item">
+                <div class="trace-icon">
+                  <i class="ri-sun-line"></i>
+                </div>
+                <div class="trace-content">
+                  <div class="trace-title">生长阶段</div>
+                  <div class="trace-info">有机种植 · 自然生长 · 无农药</div>
+                  <div class="trace-hash">0x3b5c76a2af45ee7c8f19a3507d5f274a98e2a01b</div>
+                </div>
+              </div>
+              <div class="trace-item">
+                <div class="trace-icon">
+                  <i class="ri-hand-heart-line"></i>
+                </div>
+                <div class="trace-content">
+                  <div class="trace-title">采摘阶段</div>
+                  <div class="trace-info">2023年8月15日采摘 · 人工精选</div>
+                  <div class="trace-hash">0x4e2a76f3a2b1c0d9e8f7b6a5c4d3e2f1a0b9c8d7</div>
+                </div>
+              </div>
+              <div class="trace-item">
+                <div class="trace-icon">
+                  <i class="ri-truck-line"></i>
+                </div>
+                <div class="trace-content">
+                  <div class="trace-title">物流配送</div>
+                  <div class="trace-info">冷链运输 · 全程温控</div>
+                  <div class="trace-hash">0x9f1d8e7c6b5a4d3c2b1a0f9e8d7c6b5a4d3c2b1a</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 techonology-u">
+        <h3 class="fw-bold mb-4 techonology-w">技术优势</h3>
+        <div class="d-flex mb-4">
+          <div class="trace-icon me-3">
+            <i class="ri-lock-line"></i>
+          </div>
+          <div>
+            <h5>不可篡改</h5>
+            <p>所有信息一旦上链，任何人都无法篡改，确保数据的真实性和可靠性。</p>
+          </div>
+        </div>
+        <div class="d-flex mb-4">
+          <div class="trace-icon me-3">
+            <i class="ri-eye-line"></i>
+          </div>
+          <div>
+            <h5>透明公开</h5>
+            <p>消费者可以通过扫描产品上的二维码，查看产品从种植到销售的全过程。</p>
+          </div>
+        </div>
+        <div class="d-flex mb-4">
+          <div class="trace-icon me-3">
+            <i class="ri-shield-check-line"></i>
+          </div>
+          <div>
+            <h5>防伪溯源</h5>
+            <p>每一个农产品都有唯一的区块链身份标识，消费者可以验证产品的真伪。</p>
+          </div>
+        </div>
+        <div class="d-flex mb-4">
+          <div class="trace-icon me-3">
+            <i class="ri-device-line"></i>
+          </div>
+          <div>
+            <h5>物联网结合</h5>
+            <p>我们在种植基地部署了物联网设备，自动采集温度、湿度等数据上链，确保数据真实性。</p>
+          </div>
+        </div>
+        <div class="d-flex">
+          <div class="trace-icon me-3">
+            <i class="ri-user-heart-line"></i>
+          </div>
+          <div>
+            <h5>消费者参与</h5>
+            <p>消费者可以通过平台参与产品评价，这些评价也会被记录在区块链上，形成完整的产品声誉系统。</p>
+          </div>
+        </div>
+        <img src="../img/(1).png" alt="zl.jpg" title="zl.jpg" class="img-zl2">
+        <img src="../img/(2).png" alt="zl3.jpg" title="zl3.jpg"
+          class="img-zl3">
+        <img src="../img/(3).png" alt="zl2.jpg" title="zl2.jpg" class="img-zl">
+        <img src="../img/(4).png" alt="zl5.jpg" title="zl5.jpg"
+          class="img-zl4">
+        <img src="../img/(5).png" alt="zl4.jpg" title="zl4.jpg"
+          class="img-zl5">
+      </div>
+
+      <!-- 合作伙伴 -->
+      <div class="row mb-5 asd-ltb">
+        <div class="col-12 text-center mb-4">
+          <h2 class="fw-bold">合作伙伴</h2>
+          <p class="text-muted w-75 mx-auto">与行业领先者共同推动区块链农业的发展</p>
+        </div>
+
+        <div class="col-12">
+          <div class="row align-items-center justify-content-center">
+            <div class="col-md-2 col-6 mb-4 text-center">
+              <img src="../img/a(1).png" class="img-fluid" alt="合作伙伴1">
+            </div>
+            <div class="col-md-2 col-6 mb-4 text-center">
+              <img src="../img/a(2).png" class="img-fluid" alt="合作伙伴2">
+            </div>
+            <div class="col-md-2 col-6 mb-4 text-center">
+              <img src="../img/a(3).png" class="img-fluid" alt="合作伙伴3">
+            </div>
+            <div class="col-md-2 col-6 mb-4 text-center">
+              <img src="../img/a(4).png" class="img-fluid" alt="合作伙伴4">
+            </div>
+            <div class="col-md-2 col-6 mb-4 text-center">
+              <img src="../img/a(1).png" class="img-fluid" alt="合作伙伴5">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 联系我们 -->
+      <div class="row mb-5">
+        <div class="col-12 text-center mb-4">
+          <h2 class="fw-bold">联系我们</h2>
+          <p class="text-muted w-75 mx-auto">有任何问题，请随时联系我们</p>
+        </div>
+
+        <div class="col-md-6 mb-4">
+          <div class="card h-100 contactus">
+            <div class="card-body p-4">
+              <h4 class="card-title mb-4 word-contact">公司地址</h4>
+              <div class="d-flex mb-3">
+                <div class="me-3">
+                  <i class="ri-map-pin-line text-primary" style="font-size: 24px;"></i>
+                </div>
+                <div>
+                  <h5 class="mb-1 word-contact">总部</h5>
+                  <p class="mb-0 word-contact">海南省三亚市三亚学院科技园B栋501室</p>
+                </div>
+              </div>
+              <div class="d-flex mb-3">
+                <div class="me-3">
+                  <i class="ri-map-pin-line text-primary" style="font-size: 24px;"></i>
+                </div>
+                <div>
+                  <h5 class="mb-1 word-contact">种植基地</h5>
+                  <p class="mb-0 word-contact">海南省三亚市三亚学院大后山</p>
+                </div>
+              </div>
+              <div class="d-flex mb-3">
+                <div class="me-3">
+                  <i class="ri-phone-line text-primary" style="font-size: 24px;"></i>
+                </div>
+                <div>
+                  <h5 class="mb-1 word-contact">电话</h5>
+                  <p class="mb-0 word-contact">400-123-4567</p>
+                </div>
+              </div>
+              <div class="d-flex">
+                <div class="me-3">
+                  <i class="ri-mail-line text-primary" style="font-size: 24px;"></i>
+                </div>
+                <div>
+                  <h5 class="mb-1 word-contact">邮箱</h5>
+                  <p class="mb-0 word-contact">contact@zanglitrace.com</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 mb-4">
+          <div class="card h-100 message">
+            <div class="card-body p-4">
+              <h4 class="card-title mb-4">留言咨询</h4>
+              <form>
+                <div class="mb-3">
+                  <label for="name" class="form-label">您的姓名</label>
+                  <input type="text" class="form-control" id="name" placeholder="请输入您的姓名">
+                </div>
+                <div class="mb-3">
+                  <label for="email" class="form-label">电子邮箱</label>
+                  <input type="email" class="form-control" id="email" placeholder="请输入您的电子邮箱">
+                </div>
+                <div class="mb-3">
+                  <label for="message" class="form-label">留言内容</label>
+                  <textarea class="form-control" id="message" rows="5" placeholder="请输入您的留言内容"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary w-100">
+                  <i class="ri-send-plane-line me-2"></i> 提交留言
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 页脚 -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-section">
+        <h3>区块链商城</h3>
+        <p>本商城依托区块链技术，构建透明、可信的购物生态，保障交易安全、高效执行，为您带来全新、放心的购物体验。</p>
+        <div class="mt-3">
+          <a href="#" class="text-white me-3"><i class="ri-wechat-line"></i></a>
+          <a href="#" class="text-white me-3"><i class="ri-weibo-line"></i></a>
+          <a href="#" class="text-white me-3"><i class="ri-instagram-line"></i></a>
+          <a href="#" class="text-white"><i class="ri-twitter-x-line"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-section">
+        <h3>快速链接</h3>
+        <ul class="footer-links">
+          <li><a href="home.html">首页</a></li>
+          <li><a href="products.html">产品展示</a></li>
+          <li><a href="blockchain-trace.html">溯源系统</a></li>
+          <li><a href="about.html">关于我们</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>客户服务</h3>
+        <ul class="footer-links">
+          <li><a href="#">购买指南</a></li>
+          <li><a href="#">配送方式</a></li>
+          <li><a href="#">支付方式</a></li>
+          <li><a href="#">售后服务</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>联系我们</h3>
+        <ul class="footer-links">
+          <li><i class="ri-map-pin-line me-2"></i> 海南省三亚市</li>
+          <li><i class="ri-phone-line me-2"></i> 400-123-4567</li>
+          <li><i class="ri-mail-line me-2"></i> contact@zanglitrace.com</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="copyright">
+        <p>© 2025 Agrochain农业链 版权所有 | 基于区块链技术的农产品交易平台</p>
+      </div>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

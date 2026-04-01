@@ -1,0 +1,1133 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>个人中心 - 三亚农产品交易商城</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <style>
+    .bg-primary-add {
+      line-height: 20px !important;
+    }
+
+    .bg-success-new {
+      line-height: 20px !important;
+      margin-right: 10px !important;
+    }
+
+    .me-3-new {
+      padding-top: 2px !important;
+    }
+
+    .text-center-new {
+      padding: 13px 0 13px 0 !important;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- 导航栏 -->
+  <nav class="navbar">
+    <div class="container navbar-container" style="display: flex; justify-content: space-between;align-items: center;">
+      <div style="display: flex; align-items: center;">
+        <img src="../img/8bd148c84effb7d8b223d0b25785890.png" class="w-122"
+          style="height: 46px; object-fit: cover; margin-right: 5px;" alt="syxy">
+        <a href="home.html" class="navbar-logo">Agrochain农业链</a>
+      </div>
+      <div class="navbar-links">
+        <a href="home.html" class="navbar-link">首页</a>
+        <a href="products.html" class="navbar-link">产品展示</a>
+        <a href="blockchain-trace.html" class="navbar-link">溯源系统</a>
+        <a href="about.html" class="navbar-link">关于我们</a>
+      </div>
+      <div class="navbar-actions">
+        <a href="cart.html" class="navbar-link1"><i class="ri-shopping-cart-2-line"></i> 购物车</a>
+        <a href="wallet.html" class="navbar-link"><i class="ri-wallet-3-line"></i> 我的钱包</a>
+        <a href="user.html" class="navbar-link"><i class="ri-user-3-line"></i> 个人中心</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 页面主体 -->
+  <div class="container mt-5 mb-5">
+    <div class="row">
+      <!-- 左侧用户菜单 -->
+      <div class="col-md-3 mb-4">
+        <div class="card">
+          <div class="card-body">
+            <div class="text-center mb-4">
+              <img src="../img/用户2.jpg" class="rounded-circle" width="80" height="80" alt="用户头像">
+              <h5 class="mt-3 mb-0">王小明</h5>
+              <p class="text-muted small">普通会员</p>
+              <div class="blockchain-badge mt-2">
+                <i class="ri-link-m"></i> 区块链认证用户
+              </div>
+            </div>
+
+            <div class="list-group list-group-flush">
+              <a href="#personal-info" class="list-group-item list-group-item-action d-flex align-items-center active"
+                data-bs-toggle="tab">
+                <i class="ri-user-3-line me-3 me-3-new"></i> 个人信息
+              </a>
+              <a href="#my-orders" class="list-group-item list-group-item-action d-flex align-items-center"
+                data-bs-toggle="tab">
+                <i class="ri-file-list-3-line me-3 me-3-new"></i> 我的订单
+              </a>
+              <!-- <a href="wallet.html" class="list-group-item list-group-item-action d-flex align-items-center">
+                <i class="ri-wallet-3-line me-3 me-3-new"></i> 我的钱包
+              </a> -->
+              <a href="#my-favorites" class="list-group-item list-group-item-action d-flex align-items-center"
+                data-bs-toggle="tab">
+                <i class="ri-heart-3-line me-3 me-3-new"></i> 我的收藏
+              </a>
+              <a href="#shipping-address" class="list-group-item list-group-item-action d-flex align-items-center"
+                data-bs-toggle="tab">
+                <i class="ri-map-pin-line me-3 me-3-new"></i> 收货地址
+              </a>
+              <a href="#account-security" class="list-group-item list-group-item-action d-flex align-items-center"
+                data-bs-toggle="tab">
+                <i class="ri-shield-keyhole-line me-3 me-3-new"></i> 账户安全
+              </a>
+              <a href="#blockchain-assets" class="list-group-item list-group-item-action d-flex align-items-center"
+                data-bs-toggle="tab">
+                <i class="ri-copper-coin-line me-3 me-3-new"></i> 区块链资产
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 右侧内容区域 -->
+      <div class="col-md-9">
+        <div class="tab-content">
+          <!-- 个人信息 -->
+          <div class="tab-pane fade show active" id="personal-info">
+            <div class="card mb-4">
+              <div class="card-header bg-white">
+                <h4 class="mb-0">个人信息</h4>
+              </div>
+              <div class="card-body">
+                <form>
+                  <div class="row mb-3">
+                    <label for="username" class="col-sm-3 col-form-label">用户名</label>
+                    <div class="col-sm-9">
+                      <input type="text" class="form-control" id="username" value="王小明">
+                    </div>
+                  </div>
+                  <div class="row mb-3">
+                    <label for="phone" class="col-sm-3 col-form-label">手机号</label>
+                    <div class="col-sm-9">
+                      <input type="tel" class="form-control" id="phone" value="138****8000">
+                    </div>
+                  </div>
+                  <div class="row mb-3">
+                    <label for="email" class="col-sm-3 col-form-label">邮箱</label>
+                    <div class="col-sm-9">
+                      <input type="email" class="form-control" id="email" value="wang****@example.com">
+                    </div>
+                  </div>
+                  <div class="row mb-3">
+                    <label for="gender" class="col-sm-3 col-form-label">性别</label>
+                    <div class="col-sm-9">
+                      <select class="form-select" id="gender">
+                        <option value="male" selected>男</option>
+                        <option value="female">女</option>
+                        <option value="other">其他</option>
+                      </select>
+                    </div>
+                  </div>
+                  <div class="row mb-3">
+                    <label for="birth" class="col-sm-3 col-form-label">出生日期</label>
+                    <div class="col-sm-9">
+                      <input type="date" class="form-control" id="birth" value="1990-01-01">
+                    </div>
+                  </div>
+                  <div class="row mb-3">
+                    <label for="bio" class="col-sm-3 col-form-label">个人简介</label>
+                    <div class="col-sm-9">
+                      <textarea class="form-control" id="bio" rows="3">喜欢健康有机的特产，关注区块链技术发展，期待更多区块链应用。</textarea>
+                    </div>
+                  </div>
+
+                  <!-- 新增区块链相关字段 -->
+                  <div class="row mb-3">
+                    <label for="wallet-address" class="col-sm-3 col-form-label">钱包地址</label>
+                    <div class="col-sm-9">
+                      <div class="input-group">
+                        <input type="text" class="form-control" id="wallet-address"
+                          value="0x7F9d8Fb3bf6c0ea52ca5c5B87c3D3268E6A4d70A" readonly>
+                        <button class="btn btn-outline-secondary" type="button" title="复制地址">
+                          <i class="ri-file-copy-line"></i>
+                        </button>
+                      </div>
+                      <div class="form-text">您的区块链钱包地址，用于接收代币和参与区块链交易</div>
+                    </div>
+                  </div>
+
+                  <div class="row mb-3">
+                    <label for="blockchain-level" class="col-sm-3 col-form-label">区块链等级</label>
+                    <div class="col-sm-9">
+                      <div class="d-flex align-items-center">
+                        <div class="blockchain-badge me-3">
+                          <i class="ri-vip-crown-line me-1"></i> 认证用户 Lv.3
+                        </div>
+                        <div class="progress flex-grow-1 me-3" style="height: 8px;">
+                          <div class="progress-bar bg-primary" role="progressbar" style="width: 75%;" aria-valuenow="75"
+                            aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                        <small class="text-muted">750/1000 积分</small>
+                      </div>
+                      <div class="form-text">通过购买农产品、参与区块链活动获得积分提升等级</div>
+                    </div>
+                  </div>
+
+                  <div class="row mb-3">
+                    <label for="join-time" class="col-sm-3 col-form-label">加入区块链时间</label>
+                    <div class="col-sm-9">
+                      <input type="text" class="form-control" id="join-time" value="2023年3月15日" readonly>
+                      <div class="form-text">您首次参与平台区块链生态的时间</div>
+                    </div>
+                  </div>
+
+                  <div class="row mb-3">
+                    <label for="node-status" class="col-sm-3 col-form-label">节点状态</label>
+                    <div class="col-sm-9">
+                      <div class="d-flex align-items-center gap-3">
+                        <div class="blockchain-badge bg-success bg-opacity-10">
+                          <i class="ri-check-line me-1"></i> 共识节点参与者
+                        </div>
+                        <div class="blockchain-badge bg-info bg-opacity-10">
+                          <i class="ri-star-line me-1"></i> 治理代币持有者
+                        </div>
+                      </div>
+                      <div class="form-text">您当前参与的区块链网络角色和权限</div>
+                    </div>
+                  </div>
+
+                  <div class="row mb-3">
+                    <label for="trust-score" class="col-sm-3 col-form-label">信任评分</label>
+                    <div class="col-sm-9">
+                      <div class="d-flex align-items-center">
+                        <div class="me-3">
+                          <span class="fw-bold text-success fs-4">92.5</span>
+                          <span class="text-muted">/100</span>
+                        </div>
+                        <div class="flex-grow-1">
+                          <div class="progress" style="height: 8px;">
+                            <div class="progress-bar bg-success" role="progressbar" style="width: 92.5%;"
+                              aria-valuenow="92.5" aria-valuemin="0" aria-valuemax="100"></div>
+                          </div>
+                          <div class="d-flex justify-content-between small text-muted mt-1">
+                            <span>信任度：优秀</span>
+                            <span>基于历史交易和社区贡献</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="row mb-3">
+                    <label for="achievements" class="col-sm-3 col-form-label">区块链成就</label>
+                    <div class="col-sm-9">
+                      <div class="d-flex flex-wrap gap-2">
+                        <span class="badge bg-primary">
+                          <i class="ri-shopping-bag-line me-1"></i> 首单达成
+                        </span>
+                        <span class="badge bg-success">
+                          <i class="ri-link-m me-1"></i> 溯源验证师
+                        </span>
+                        <span class="badge bg-info">
+                          <i class="ri-community-line me-1"></i> 社区贡献者
+                        </span>
+                        <span class="badge bg-warning">
+                          <i class="ri-coins-line me-1"></i> 代币收集者
+                        </span>
+                        <span class="badge bg-secondary">
+                          <i class="ri-time-line me-1"></i> 早期用户
+                        </span>
+                      </div>
+                      <div class="form-text">您在平台获得的区块链相关荣誉和成就</div>
+                    </div>
+                  </div>
+
+                  <div class="blockchain-badge mb-4 mx-auto w-75 text-center">
+                    <i class="ri-link-m me-2"></i> 您的个人信息受区块链保护，仅您本人可以授权修改
+                  </div>
+                  <div class="text-center text-center-new">
+                    <button type="submit" class="btn btn-primary px-4">
+                      <i class="ri-save-line me-2"></i> 保存修改
+                    </button>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+
+          <!-- 我的订单 -->
+          <div class="tab-pane fade" id="my-orders">
+            <div class="card mb-4">
+              <div class="card-header bg-white">
+                <div class="d-flex justify-content-between align-items-center">
+                  <h4 class="mb-0">我的订单</h4>
+                  <div class="d-flex gap-2">
+                    <div class="input-group">
+                      <input type="text" class="form-control" placeholder="订单号/商品名称">
+                      <button class="btn btn-outline-secondary" type="button">
+                        <i class="ri-search-line"></i>
+                      </button>
+                    </div>
+                    <div class="dropdown">
+                      <button class="btn btn-outline-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                        订单状态
+                      </button>
+                      <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#">全部订单</a></li>
+                        <li><a class="dropdown-item" href="#">待付款</a></li>
+                        <li><a class="dropdown-item" href="#">待发货</a></li>
+                        <li><a class="dropdown-item" href="#">待收货</a></li>
+                        <li><a class="dropdown-item" href="#">已完成</a></li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="card-body p-0">
+                <!-- 订单列表 -->
+                <div class="list-group list-group-flush">
+                  <!-- 订单1 -->
+                  <div class="list-group-item p-4">
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                      <div>
+                        <span class="text-muted me-3">订单号: SL2023091500325</span>
+                        <span class="text-muted">2023-09-15 15:30:42</span>
+                      </div>
+                      <span class="badge bg-success">已支付</span>
+                    </div>
+                    <div class="row mb-3">
+                      <div class="col-md-8">
+                        <div class="d-flex">
+                          <img src="../img/芒果.jpg" class="rounded" width="70" height="70" style="object-fit: cover;"
+                            alt="有机农产品礼盒装">
+                          <div class="ms-3">
+                            <h6 class="mb-1">芒果</h6>
+                            <p class="text-muted small mb-1">规格：1kg、3kg、5kg...</p>
+                            <div class="blockchain-badge small">
+                              <i class="ri-link-m"></i> 区块链认证
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="col-md-4 text-md-end mt-3 mt-md-0">
+                        <div class="mb-2">
+                          <span class="text-muted me-2">数量:</span>
+                          <span>1</span>
+                        </div>
+                        <div>
+                          <span class="text-muted me-2">金额:</span>
+                          <span class="fw-bold text-primary">¥28.00</span>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="border-top pt-3 d-flex justify-content-between align-items-center">
+                      <div>
+                        <span class="text-muted me-2">共1件商品</span>
+                        <span class="fw-bold text-primary">订单总额: ¥28.00</span>
+                        <span class="small text-muted">(含运费:¥0.00)</span>
+                      </div>
+                      <div class="d-flex gap-2">
+                        <a href="#" class="btn btn-sm btn-outline-primary">
+                          <i class="ri-truck-line me-1"></i> 查看物流
+                        </a>
+                        <a href="#" class="btn btn-sm btn-outline-primary">
+                          <i class="ri-file-list-3-line me-1"></i> 订单详情
+                        </a>
+                        <a href="#" class="btn btn-sm btn-primary">
+                          <i class="ri-link-m me-1"></i> 区块链溯源
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- 订单2 -->
+                  <div class="list-group-item p-4">
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                      <div>
+                        <span class="text-muted me-3">订单号: SL2023082600198</span>
+                        <span class="text-muted">2023-08-26 10:15:38</span>
+                      </div>
+                      <span class="badge bg-info">已完成</span>
+                    </div>
+                    <div class="row mb-3">
+                      <div class="col-md-8">
+                        <div class="d-flex">
+                          <img src="../img/红薯.jpg" class="rounded" width="70" height="70" style="object-fit: cover;"
+                            alt="农产品果酒">
+                          <div class="ms-3">
+                            <h6 class="mb-1">红薯</h6>
+                            <p class="text-muted small mb-1">规格：1kg、3kg、5kg...</p>
+                            <div class="blockchain-badge small">
+                              <i class="ri-link-m"></i> 区块链认证
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="col-md-4 text-md-end mt-3 mt-md-0">
+                        <div class="mb-2">
+                          <span class="text-muted me-2">数量:</span>
+                          <span>2</span>
+                        </div>
+                        <div>
+                          <span class="text-muted me-2">金额:</span>
+                          <span class="fw-bold text-primary">¥64.00</span>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="border-top pt-3 d-flex justify-content-between align-items-center">
+                      <div>
+                        <span class="text-muted me-2">共2件商品</span>
+                        <span class="fw-bold text-primary">订单总额: ¥128.00</span>
+                        <span class="small text-muted">(含运费:¥0.00)</span>
+                      </div>
+                      <div class="d-flex gap-2">
+                        <a href="#" class="btn btn-sm btn-outline-primary">
+                          <i class="ri-file-list-3-line me-1"></i> 订单详情
+                        </a>
+                        <a href="#" class="btn btn-sm btn-outline-primary">
+                          <i class="ri-shopping-cart-2-line me-1"></i> 再次购买
+                        </a>
+                        <a href="#" class="btn btn-sm btn-primary">
+                          <i class="ri-link-m me-1"></i> 区块链溯源
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- 订单3 -->
+                  <div class="list-group-item p-4">
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                      <div>
+                        <span class="text-muted me-3">订单号: SL2023071500089</span>
+                        <span class="text-muted">2023-07-15 09:22:17</span>
+                      </div>
+                      <span class="badge bg-info">已完成</span>
+                    </div>
+                    <div class="row mb-3">
+                      <div class="col-md-8">
+                        <div class="d-flex">
+                          <img src="../img/红枣.jpg" class="rounded" width="70" height="70" style="object-fit: cover;"
+                            alt="农产品干">
+                          <div class="ms-3">
+                            <h6 class="mb-1">红枣 </h6>
+                            <p class="text-muted small mb-1">规格：1kg、3kg、5kg...</p>
+                            <div class="blockchain-badge small">
+                              <i class="ri-link-m"></i> 区块链认证
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="col-md-4 text-md-end mt-3 mt-md-0">
+                        <div class="mb-2">
+                          <span class="text-muted me-2">数量:</span>
+                          <span>3</span>
+                        </div>
+                        <div>
+                          <span class="text-muted me-2">金额:</span>
+                          <span class="fw-bold text-primary">¥18.00</span>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="border-top pt-3 d-flex justify-content-between align-items-center">
+                      <div>
+                        <span class="text-muted me-2">共3件商品</span>
+                        <span class="fw-bold text-primary">订单总额: ¥54.00</span>
+                        <span class="small text-muted">(含运费:¥0.00)</span>
+                      </div>
+                      <div class="d-flex gap-2">
+                        <a href="#" class="btn btn-sm btn-outline-primary">
+                          <i class="ri-file-list-3-line me-1"></i> 订单详情
+                        </a>
+                        <a href="#" class="btn btn-sm btn-outline-primary">
+                          <i class="ri-shopping-cart-2-line me-1"></i> 再次购买
+                        </a>
+                        <a href="#" class="btn btn-sm btn-primary">
+                          <i class="ri-link-m me-1"></i> 区块链溯源
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 分页 -->
+                <nav aria-label="订单分页" class="my-4 px-4">
+                  <ul class="pagination justify-content-center">
+                    <li class="page-item disabled">
+                      <a class="page-link" href="#" tabindex="-1" aria-disabled="true">上一页</a>
+                    </li>
+                    <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                    <li class="page-item"><a class="page-link" href="#">2</a></li>
+                    <li class="page-item"><a class="page-link" href="#">3</a></li>
+                    <li class="page-item">
+                      <a class="page-link" href="#">下一页</a>
+                    </li>
+                  </ul>
+                </nav>
+              </div>
+            </div>
+          </div>
+
+          <!-- 我的收藏 -->
+          <div class="tab-pane fade" id="my-favorites">
+            <div class="card mb-4">
+              <div class="card-header bg-white">
+                <div class="d-flex justify-content-between align-items-center">
+                  <h4 class="mb-0">我的收藏</h4>
+                  <div class="dropdown">
+                    <button class="btn btn-outline-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                      默认排序
+                    </button>
+                    <ul class="dropdown-menu">
+                      <li><a class="dropdown-item" href="#">默认排序</a></li>
+                      <li><a class="dropdown-item" href="#">价格从高到低</a></li>
+                      <li><a class="dropdown-item" href="#">价格从低到高</a></li>
+                      <li><a class="dropdown-item" href="#">收藏时间</a></li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <div class="card-body">
+                <div class="row">
+                  <!-- 收藏商品1 -->
+                  <div class="col-md-4 mb-4">
+                    <div class="card h-100">
+                      <div style="position: relative;">
+                        <span class="blockchain-badge" style="position: absolute; top: 10px; left: 10px;">
+                          <i class="ri-link-m"></i> 区块链认证
+                        </span>
+                        <img src="../img/山竹.jpg" alt="山竹" class="card-img-top"
+                          style="height: 180px; object-fit: cover;">
+                      </div>
+                      <div class="card-body">
+                        <h5 class="card-title">山竹</h5>
+                        <p class="card-text text-truncate">“热带果后”山竹，清甜多汁，营养丰富超美味。</p>
+                        <div class="d-flex justify-content-between align-items-center">
+                          <span class="fw-bold text-primary">¥28.00</span>
+                          <div class="d-flex gap-1">
+                            <a href="product-detail.html" class="btn btn-sm btn-outline-primary"><i
+                                class="ri-eye-line"></i></a>
+                            <button class="btn btn-sm btn-outline-danger"><i class="ri-heart-fill"></i></button>
+                            <button class="btn btn-sm btn-primary"><i class="ri-shopping-cart-2-line"></i></button>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- 收藏商品2 -->
+                  <div class="col-md-4 mb-4">
+                    <div class="card h-100">
+                      <div style="position: relative;">
+                        <span class="blockchain-badge" style="position: absolute; top: 10px; left: 10px;">
+                          <i class="ri-link-m"></i> 区块链认证
+                        </span>
+                        <img src="../img/西瓜.jpg" alt="西瓜" class="card-img-top"
+                          style="height: 180px; object-fit: cover;">
+                      </div>
+                      <div class="card-body">
+                        <h5 class="card-title">西瓜</h5>
+                        <p class="card-text text-truncate">甘甜多汁的盛夏佳果，消暑解渴必备。</p>
+                        <div class="d-flex justify-content-between align-items-center">
+                          <span class="fw-bold text-primary">¥18.00</span>
+                          <div class="d-flex gap-1">
+                            <a href="product-detail.html" class="btn btn-sm btn-outline-primary"><i
+                                class="ri-eye-line"></i></a>
+                            <button class="btn btn-sm btn-outline-danger"><i class="ri-heart-fill"></i></button>
+                            <button class="btn btn-sm btn-primary"><i class="ri-shopping-cart-2-line"></i></button>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- 收藏商品3 -->
+                  <div class="col-md-4 mb-4">
+                    <div class="card h-100">
+                      <div style="position: relative;">
+                        <span class="blockchain-badge" style="position: absolute; top: 10px; left: 10px;">
+                          <i class="ri-link-m"></i> 区块链认证
+                        </span>
+                        <img src="../img/橙子.jpg" alt="橙子" class="card-img-top"
+                          style="height: 180px; object-fit: cover;">
+                      </div>
+                      <div class="card-body">
+                        <h5 class="card-title">橙子</h5>
+                        <p class="card-text text-truncate">多汁味甜营养丰，柑橘家族的明星。</p>
+                        <div class="d-flex justify-content-between align-items-center">
+                          <span class="fw-bold text-primary">¥12.00</span>
+                          <div class="d-flex gap-1">
+                            <a href="product-detail.html" class="btn btn-sm btn-outline-primary"><i
+                                class="ri-eye-line"></i></a>
+                            <button class="btn btn-sm btn-outline-danger"><i class="ri-heart-fill"></i></button>
+                            <button class="btn btn-sm btn-primary"><i class="ri-shopping-cart-2-line"></i></button>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- 收藏商品4 -->
+                  <div class="col-md-4 mb-4">
+                    <div class="card h-100">
+                      <div style="position: relative;">
+                        <span class="blockchain-badge" style="position: absolute; top: 10px; left: 10px;">
+                          <i class="ri-link-m"></i> 区块链认证
+                        </span>
+                        <img src="../img/椰子.jpg" alt="山竹" class="card-img-top"
+                          style="height: 180px; object-fit: cover;">
+                      </div>
+                      <div class="card-body">
+                        <h5 class="card-title">椰子</h5>
+                        <p class="card-text text-truncate">纯绿色，无污染，无添加，原生态，好喝。</p>
+                        <div class="d-flex justify-content-between align-items-center">
+                          <span class="fw-bold text-primary">¥35.00</span>
+                          <div class="d-flex gap-1">
+                            <a href="product-detail.html" class="btn btn-sm btn-outline-primary"><i
+                                class="ri-eye-line"></i></a>
+                            <button class="btn btn-sm btn-outline-danger"><i class="ri-heart-fill"></i></button>
+                            <button class="btn btn-sm btn-primary"><i class="ri-shopping-cart-2-line"></i></button>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- 收藏商品5 -->
+                  <div class="col-md-4 mb-4">
+                    <div class="card h-100">
+                      <div style="position: relative;">
+                        <span class="blockchain-badge" style="position: absolute; top: 10px; left: 10px;">
+                          <i class="ri-link-m"></i> 区块链认证
+                        </span>
+                        <img src="../img/芒果.jpg" alt="山竹" class="card-img-top"
+                          style="height: 180px; object-fit: cover;">
+                      </div>
+                      <div class="card-body">
+                        <h5 class="card-title">芒果</h5>
+                        <p class="card-text text-truncate">天然有机种植，果肉饱满香甜，热带水果之王。</p>
+                        <div class="d-flex justify-content-between align-items-center">
+                          <span class="fw-bold text-primary">¥35.00</span>
+                          <div class="d-flex gap-1">
+                            <a href="product-detail.html" class="btn btn-sm btn-outline-primary"><i
+                                class="ri-eye-line"></i></a>
+                            <button class="btn btn-sm btn-outline-danger"><i class="ri-heart-fill"></i></button>
+                            <button class="btn btn-sm btn-primary"><i class="ri-shopping-cart-2-line"></i></button>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 分页 -->
+                <nav aria-label="收藏分页" class="mt-4">
+                  <ul class="pagination justify-content-center">
+                    <li class="page-item disabled">
+                      <a class="page-link" href="#" tabindex="-1" aria-disabled="true">上一页</a>
+                    </li>
+                    <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                    <li class="page-item"><a class="page-link" href="#">2</a></li>
+                    <li class="page-item">
+                      <a class="page-link" href="#">下一页</a>
+                    </li>
+                  </ul>
+                </nav>
+              </div>
+            </div>
+          </div>
+
+          <!-- 收货地址 -->
+          <div class="tab-pane fade" id="shipping-address">
+            <div class="card mb-4">
+              <div class="card-header bg-white">
+                <div class="d-flex justify-content-between align-items-center">
+                  <h4 class="mb-0">我的收货地址</h4>
+                  <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#addAddressModal">
+                    <i class="ri-add-line me-1"></i> 新增地址
+                  </button>
+                </div>
+              </div>
+              <div class="card-body">
+                <div class="row">
+                  <!-- 地址1 -->
+                  <div class="col-md-6 mb-4">
+                    <div class="card h-100">
+                      <div class="card-body">
+                        <div class="d-flex justify-content-between mb-3">
+                          <h5 class="card-title">王小明</h5>
+                          <span class="badge bg-primary bg-primary-add">默认地址</span>
+                        </div>
+                        <p class="card-text mb-1">联系电话: 138****8000</p>
+                        <p class="card-text mb-3">海南省三亚市中心广场附近三亚小区3栋2单元501室</p>
+                        <div class="d-flex justify-content-end gap-2">
+                          <button class="btn btn-sm btn-outline-primary">
+                            <i class="ri-edit-line me-1"></i> 编辑
+                          </button>
+                          <button class="btn btn-sm btn-outline-danger">
+                            <i class="ri-delete-bin-line me-1"></i> 删除
+                          </button>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- 地址2 -->
+                  <div class="col-md-6 mb-4">
+                    <div class="card h-100">
+                      <div class="card-body">
+                        <div class="d-flex justify-content-between mb-3">
+                          <h5 class="card-title">王小明 (公司)</h5>
+                        </div>
+                        <p class="card-text mb-1">联系电话: 138****8000</p>
+                        <p class="card-text mb-3">海南省三亚市吉利集团</p>
+                        <div class="d-flex justify-content-end gap-2">
+                          <button class="btn btn-sm btn-outline-secondary">
+                            <i class="ri-checkbox-circle-line me-1"></i> 设为默认
+                          </button>
+                          <button class="btn btn-sm btn-outline-primary">
+                            <i class="ri-edit-line me-1"></i> 编辑
+                          </button>
+                          <button class="btn btn-sm btn-outline-danger">
+                            <i class="ri-delete-bin-line me-1"></i> 删除
+                          </button>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- 地址3 -->
+                  <div class="col-md-6 mb-4">
+                    <div class="card h-100">
+                      <div class="card-body">
+                        <div class="d-flex justify-content-between mb-3">
+                          <h5 class="card-title">王小明 (学校)</h5>
+                        </div>
+                        <p class="card-text mb-1">联系电话: 138****8000</p>
+                        <p class="card-text mb-3">海南省三亚市三亚学院盛宝学院</p>
+                        <div class="d-flex justify-content-end gap-2">
+                          <button class="btn btn-sm btn-outline-secondary">
+                            <i class="ri-checkbox-circle-line me-1"></i> 设为默认
+                          </button>
+                          <button class="btn btn-sm btn-outline-primary">
+                            <i class="ri-edit-line me-1"></i> 编辑
+                          </button>
+                          <button class="btn btn-sm btn-outline-danger">
+                            <i class="ri-delete-bin-line me-1"></i> 删除
+                          </button>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- 地址4 -->
+                  <div class="col-md-6 mb-4">
+                    <div class="card h-100">
+                      <div class="card-body">
+                        <div class="d-flex justify-content-between mb-3">
+                          <h5 class="card-title">李晓</h5>
+                        </div>
+                        <p class="card-text mb-1">联系电话: 152****7888</p>
+                        <p class="card-text mb-3">海南省海口市秀英区南海大道C栋145-21室</p>
+                        <div class="d-flex justify-content-end gap-2">
+                          <button class="btn btn-sm btn-outline-secondary">
+                            <i class="ri-checkbox-circle-line me-1"></i> 设为默认
+                          </button>
+                          <button class="btn btn-sm btn-outline-primary">
+                            <i class="ri-edit-line me-1"></i> 编辑
+                          </button>
+                          <button class="btn btn-sm btn-outline-danger">
+                            <i class="ri-delete-bin-line me-1"></i> 删除
+                          </button>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- 地址5 -->
+                  <div class="col-md-6 mb-4">
+                    <div class="card h-100">
+                      <div class="card-body">
+                        <div class="d-flex justify-content-between mb-3">
+                          <h5 class="card-title">张作霖</h5>
+                        </div>
+                        <p class="card-text mb-1">联系电话: 165****1452</p>
+                        <p class="card-text mb-3">吉林省四平市英雄大路解放大街101-236号楼</p>
+                        <div class="d-flex justify-content-end gap-2">
+                          <button class="btn btn-sm btn-outline-secondary">
+                            <i class="ri-checkbox-circle-line me-1"></i> 设为默认
+                          </button>
+                          <button class="btn btn-sm btn-outline-primary">
+                            <i class="ri-edit-line me-1"></i> 编辑
+                          </button>
+                          <button class="btn btn-sm btn-outline-danger">
+                            <i class="ri-delete-bin-line me-1"></i> 删除
+                          </button>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 新增地址弹窗 -->
+            <div class="modal fade" id="addAddressModal" tabindex="-1" aria-labelledby="addAddressModalLabel"
+              aria-hidden="true">
+              <div class="modal-dialog modal-lg">
+                <div class="modal-content">
+                  <div class="modal-header">
+                    <h5 class="modal-title" id="addAddressModalLabel">新增收货地址</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                  </div>
+                  <div class="modal-body">
+                    <form>
+                      <div class="row mb-3">
+                        <div class="col-md-6">
+                          <label for="receiver" class="form-label">收货人</label>
+                          <input type="text" class="form-control" id="receiver" placeholder="请输入收货人姓名">
+                        </div>
+                        <div class="col-md-6">
+                          <label for="phone" class="form-label">联系电话</label>
+                          <input type="tel" class="form-control" id="phone" placeholder="请输入联系电话">
+                        </div>
+                      </div>
+                      <div class="row mb-3">
+                        <div class="col-md-4">
+                          <label for="province" class="form-label">省份</label>
+                          <select class="form-select" id="province">
+                            <option selected>请选择省份</option>
+                            <option>云南省</option>
+                            <option>四川省</option>
+                            <option>西藏自治区</option>
+                          </select>
+                        </div>
+                        <div class="col-md-4">
+                          <label for="city" class="form-label">城市</label>
+                          <select class="form-select" id="city">
+                            <option selected>请选择城市</option>
+                            <option>迪庆藏族自治州</option>
+                            <option>昆明市</option>
+                            <option>丽江市</option>
+                          </select>
+                        </div>
+                        <div class="col-md-4">
+                          <label for="district" class="form-label">区县</label>
+                          <select class="form-select" id="district">
+                            <option selected>请选择区县</option>
+                            <option>三亚市</option>
+                            <option>德钦县</option>
+                            <option>维西县</option>
+                          </select>
+                        </div>
+                      </div>
+                      <div class="mb-3">
+                        <label for="address" class="form-label">详细地址</label>
+                        <textarea class="form-control" id="address" rows="3"
+                          placeholder="请输入详细地址信息，如街道名称、门牌号等"></textarea>
+                      </div>
+                      <div class="mb-3">
+                        <label for="tag" class="form-label">地址标签</label>
+                        <input type="text" class="form-control" id="tag" placeholder="如：家、公司等，选填">
+                      </div>
+                      <div class="form-check mb-3">
+                        <input class="form-check-input" type="checkbox" id="defaultAddress">
+                        <label class="form-check-label" for="defaultAddress">
+                          设为默认收货地址
+                        </label>
+                      </div>
+                    </form>
+                  </div>
+                  <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">取消</button>
+                    <button type="button" class="btn btn-primary">保存地址</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 账户安全 -->
+          <div class="tab-pane fade" id="account-security">
+            <div class="card mb-4">
+              <div class="card-header bg-white">
+                <h4 class="mb-0">账户安全</h4>
+              </div>
+              <div class="card-body">
+                <div class="blockchain-badge w-100 d-flex align-items-center justify-content-center py-2 mb-4">
+                  <i class="ri-shield-check-line me-2"></i>
+                  <span>您的账户已通过区块链技术加密保护，安全级别较高</span>
+                </div>
+
+                <!-- 登录密码 -->
+                <div class="d-flex justify-content-between align-items-center p-3 border-bottom">
+                  <div>
+                    <h5 class="mb-1">登录密码</h5>
+                    <p class="text-muted mb-0 small">用于登录账户，建议定期修改</p>
+                  </div>
+                  <button class="btn btn-outline-primary">修改</button>
+                </div>
+
+                <!-- 支付密码 -->
+                <div class="d-flex justify-content-between align-items-center p-3 border-bottom">
+                  <div>
+                    <h5 class="mb-1">支付密码</h5>
+                    <p class="text-muted mb-0 small">用于区块链交易和支付确认，请妥善保管</p>
+                  </div>
+                  <button class="btn btn-outline-primary">修改</button>
+                </div>
+
+                <!-- 手机绑定 -->
+                <div class="d-flex justify-content-between align-items-center p-3 border-bottom">
+                  <div>
+                    <h5 class="mb-1">手机绑定</h5>
+                    <p class="text-muted mb-0 small">已绑定：138****8000</p>
+                  </div>
+                  <button class="btn btn-outline-primary">修改</button>
+                </div>
+
+                <!-- 邮箱绑定 -->
+                <div class="d-flex justify-content-between align-items-center p-3 border-bottom">
+                  <div>
+                    <h5 class="mb-1">邮箱绑定</h5>
+                    <p class="text-muted mb-0 small">已绑定：wang****@example.com</p>
+                  </div>
+                  <button class="btn btn-outline-primary">修改</button>
+                </div>
+
+                <!-- 实名认证 -->
+                <div class="d-flex justify-content-between align-items-center p-3 border-bottom">
+                  <div>
+                    <h5 class="mb-1">实名认证</h5>
+                    <p class="text-muted mb-0 small">已认证：王小明（身份信息已加密保存）</p>
+                  </div>
+                  <span class="badge bg-success bg-success-new">已认证</span>
+                </div>
+
+                <!-- 钱包管理 -->
+                <div class="d-flex justify-content-between align-items-center p-3">
+                  <div>
+                    <h5 class="mb-1">区块链钱包管理</h5>
+                    <p class="text-muted mb-0 small">钱包地址：0x7F9...4d70A（已备份私钥）</p>
+                  </div>
+                  <a href="wallet.html" class="btn btn-primary">管理</a>
+                </div>
+
+                <!-- 安全提示 -->
+                <div class="alert alert-warning mt-4" role="alert">
+                  <h5 class="alert-heading"><i class="ri-information-line me-2"></i> 安全提示</h5>
+                  <p class="mb-0">请勿将账户密码、支付密码和私钥泄露给他人。平台工作人员不会以任何理由向您索要密码和私钥。</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 区块链资产 -->
+          <div class="tab-pane fade" id="blockchain-assets">
+            <div class="card mb-4">
+              <div class="card-header bg-white">
+                <div class="d-flex justify-content-between align-items-center">
+                  <h4 class="mb-0">区块链资产</h4>
+                  <a href="wallet.html" class="btn btn-primary">
+                    <i class="ri-wallet-3-line me-1"></i> 前往钱包管理
+                  </a>
+                </div>
+              </div>
+              <div class="card-body">
+                <!-- 资产概览 -->
+                <div class="row mb-4">
+                  <div class="col-md-6 mb-3">
+                    <div class="card bg-primary text-white">
+                      <div class="card-body p-4">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                          <h5 class="m-0">ZLT代币余额</h5>
+                        </div>
+                        <h2 class="fw-bold mb-3">2,458.36 ZLT</h2>
+                        <div class="d-flex justify-content-between">
+                          <span>约合: ¥2,458.36</span>
+                          <span>1 ZLT = ¥1.00</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-md-6 mb-3">
+                    <div class="card bg-secondary text-white">
+                      <div class="card-body p-4">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                          <h5 class="m-0">ETH余额</h5>
+                        </div>
+                        <h2 class="fw-bold mb-3">0.085 ETH</h2>
+                        <div class="d-flex justify-content-between">
+                          <span>约合: ¥1,190.00</span>
+                          <span>1 ETH = ¥14,000.00</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 代币收益 -->
+                <h5 class="mb-3">代币收益</h5>
+                <div class="table-responsive mb-4">
+                  <table class="table table-hover">
+                    <thead class="table-light">
+                      <tr>
+                        <th scope="col">收益来源</th>
+                        <th scope="col">金额</th>
+                        <th scope="col">时间</th>
+                        <th scope="col">状态</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td>商品购买返现</td>
+                        <td class="text-success">+12.80 ZLT</td>
+                        <td>2023-09-15</td>
+                        <td><span class="badge bg-success">已到账</span></td>
+                      </tr>
+                      <tr>
+                        <td>区块链任务奖励</td>
+                        <td class="text-success">+50.00 ZLT</td>
+                        <td>2023-09-10</td>
+                        <td><span class="badge bg-success">已到账</span></td>
+                      </tr>
+                      <tr>
+                        <td>生态贡献奖励</td>
+                        <td class="text-success">+20.00 ZLT</td>
+                        <td>2023-09-01</td>
+                        <td><span class="badge bg-success">已到账</span></td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+
+                <!-- NFT资产 -->
+                <h5 class="mb-3">NFT资产</h5>
+                <div class="row">
+                  <div class="col-md-4 mb-4">
+                    <div class="card h-100">
+                      <img src="../img/认证1.jpg" alt="种植认证NFT" class="card-img-top">
+                      <div class="card-body">
+                        <h5 class="card-title">种植认证NFT</h5>
+                        <p class="text-muted small mb-2">编号: #2023001</p>
+                        <div class="blockchain-badge small mb-3">
+                          <i class="ri-link-m"></i> 已验证
+                        </div>
+                        <div class="d-flex justify-content-between align-items-center">
+                          <span class="fw-bold">数量: 1</span>
+                          <button class="btn btn-sm btn-outline-primary">查看</button>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-md-4 mb-4">
+                    <div class="card h-100">
+                      <img src="../img/认证2.jpg" alt="虚拟土地NFT" style="height: 253PX;" class="card-img-top">
+                      <div class="card-body">
+                        <h5 class="card-title">虚拟土地NFT</h5>
+                        <p class="text-muted small mb-2">编号: #L202112A</p>
+                        <div class="blockchain-badge small mb-3">
+                          <i class="ri-link-m"></i> 已验证
+                        </div>
+                        <div class="d-flex justify-content-between align-items-center">
+                          <span class="fw-bold">数量: 1</span>
+                          <button class="btn btn-sm btn-outline-primary">查看</button>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 区块链活动 -->
+                <h5 class="mb-3">区块链活动</h5>
+                <div class="card mb-4">
+                  <div class="card-body">
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                      <h5 class="card-title mb-0">农产品共识节点计划</h5>
+                      <span class="badge bg-primary">进行中</span>
+                    </div>
+                    <p class="card-text">参与三亚农产品区块链网络的共识节点运行，获取网络奖励和治理权。</p>
+                    <div class="progress mb-3">
+                      <div class="progress-bar" role="progressbar" style="width: 35%;" aria-valuenow="35"
+                        aria-valuemin="0" aria-valuemax="100">35%</div>
+                    </div>
+                    <div class="d-flex justify-content-between">
+                      <span class="text-muted small">已质押: 1,000 ZLT</span>
+                      <button class="btn btn-sm btn-primary">参与质押</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 页脚 -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-section">
+        <h3>农产品交易</h3>
+        <p>致力于通过区块链技术，为每一位消费者提供真实、透明的三亚特产农产品。</p>
+        <div class="mt-3">
+          <a href="#" class="text-white me-3"><i class="ri-wechat-line"></i></a>
+          <a href="#" class="text-white me-3"><i class="ri-weibo-line"></i></a>
+          <a href="#" class="text-white me-3"><i class="ri-instagram-line"></i></a>
+          <a href="#" class="text-white"><i class="ri-twitter-x-line"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-section">
+        <h3>快速链接</h3>
+        <ul class="footer-links">
+          <li><a href="home.html">首页</a></li>
+          <li><a href="products.html">产品展示</a></li>
+          <li><a href="blockchain-trace.html">溯源系统</a></li>
+          <li><a href="about.html">关于我们</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>客户服务</h3>
+        <ul class="footer-links">
+          <li><a href="#">购买指南</a></li>
+          <li><a href="#">配送方式</a></li>
+          <li><a href="#">支付方式</a></li>
+          <li><a href="#">售后服务</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>联系我们</h3>
+        <ul class="footer-links">
+          <li><i class="ri-map-pin-line me-2"></i> 海南省三亚市</li>
+          <li><i class="ri-phone-line me-2"></i> 400-123-4567</li>
+          <li><i class="ri-mail-line me-2"></i> contact@zanglitrace.com</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="copyright">
+        <p>© 2025农产品交易 版权所有 | 基于区块链技术的农产品交易平台</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

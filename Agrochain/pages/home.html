@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>三亚农产品 - 区块链溯源商城</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <body style="background-color:#fffcfc;">
+  <!-- 导航栏 -->
+  <nav class="navbar">
+    <div class="container navbar-container" style="display: flex; justify-content: space-between;align-items: center;">
+      <div style="display: flex; align-items: center;">
+      <img src="../img/8bd148c84effb7d8b223d0b25785890.png" 
+           class="w-122" style="height: 46px; object-fit: cover; margin-right: 5px;" alt="syxy">
+      <a href="home.html" class="navbar-logo">Agrochain农业链</a>
+      </div>
+      <div class="navbar-links">
+        <a href="home.html" class="navbar-link">首页</a>
+        <a href="products.html" class="navbar-link">产品展示</a>
+        <a href="blockchain-trace.html" class="navbar-link">溯源系统</a>
+        <a href="about.html" class="navbar-link">关于我们</a>
+      </div>
+      <div class="navbar-actions">
+        <a href="cart.html" class="navbar-link1"><i class="ri-shopping-cart-2-line"></i> 购物车</a>
+        <a href="wallet.html" class="navbar-link"><i class="ri-wallet-3-line"></i> 我的钱包</a>
+        <a href="user.html" class="navbar-link"><i class="ri-user-3-line"></i> 个人中心</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 主横幅 -->
+  <div class="container mt-4">
+    <div class="card" style="border-radius: 15px; overflow: hidden;">
+      <div style="position: relative;">
+        <img src="../img/首页图.jpg" 
+             class="w-100" style="height: 400px; object-fit: cover;" alt="三亚农产品">
+        <div style="position: absolute; bottom: 0; left: 0; right: 0; padding: 30px; background: linear-gradient(to top, rgba(0,0,0,0.7), transparent);">
+          <h1 class="text-white fw-bold">三亚农产品 - 大自然的馈赠</h1>
+          <p class="text-white mb-4">每一颗农产品，都有独特的区块链身份标识，从种植到收获，全程可追溯</p>
+          <div class="d-flex gap-3">
+            <a href="products.html" class="btn btn-primary">立即选购</a>
+            <a href="blockchain-trace.html" class="btn btn-outline" style="background: rgba(255,255,255,0.2); color: white; border-color: white;">了解溯源系统</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  
+
+  <!-- 区块链溯源系统介绍 -->
+  <!-- <div class="container mt-5" style="background-image: url('../img/4814b1ee0396c9d3f01666b0254acc2.jpg'); background-size: cover; background-position: center; padding: 20px;">
+    <div class="row align-items-center">
+      <div class="col-md-6">
+        <h2 class="fw-bold mb-4">区块链溯源 - 保证正品</h2>
+        <p class="text-muted">通过区块链技术，我们为每一颗农产品提供独一无二的身份标识，您可以追踪整个生命周期:</p>
+        <ul class="list-unstyled mt-4">
+          <li class="d-flex align-items-center mb-3">
+            <div class="trace-icon me-3">
+              <i class="ri-plant-line"></i>
+            </div>
+            <div>
+              <h5 class="m-0">种植环境记录</h5>
+              <p class="text-muted small m-0">海拔3000米以上，无污染环境</p>
+            </div>
+          </li>
+          <li class="d-flex align-items-center mb-3">
+            <div class="trace-icon me-3">
+              <i class="ri-sun-line"></i>
+            </div>
+            <div>
+              <h5 class="m-0">生长过程监控</h5>
+              <p class="text-muted small m-0">真实记录生长环境和天气数据</p>
+            </div>
+          </li>
+          <li class="d-flex align-items-center mb-3">
+            <div class="trace-icon me-3">
+              <i class="ri-hand-heart-line"></i>
+            </div>
+            <div>
+              <h5 class="m-0">采摘与加工</h5>
+              <p class="text-muted small m-0">传统工艺与现代科技的结合</p>
+            </div>
+          </li>
+          <li class="d-flex align-items-center">
+            <div class="trace-icon me-3">
+              <i class="ri-truck-line"></i>
+            </div>
+            <div>
+              <h5 class="m-0">物流与配送</h5>
+              <p class="text-muted small m-0">每一步流转都记录在区块链上</p>
+            </div>
+          </li>
+        </ul>
+        <a href="blockchain-trace.html" class="btn btn-primary mt-4">探索溯源系统</a>
+      </div>
+      <div class="col-md-6">
+        <img src="../img/1b798f955555a75e1c10ccb221e25976_.jpg" 
+              class="w-105" style="height: 497px; width: 524px;border-radius: 10px;"  alt="区块链溯源系统">
+      </div>
+    </div>
+  </div> -->
+
+  <div class="container mt-5">
+    <div class="row">
+        <div class="col">
+            <h2 class="fw-bold mb-4 text-center">区块链溯源 - 保证正品</h2>
+            <p class="text-muted text-center mb-5">通过区块链技术，我们为每一颗农产品提供独一无二的身份标识，您可以追踪整个生命周期:</p>
+        </div>
+    </div>
+    <div class="row row-cols-1 row-cols-md-4 g-4">
+      <div class="col-custom" style="width: 20%;">
+          <div class="card h-100 bg-light position-relative">
+              <img src="../img/图1.jpg" class="card-img-top" style="object-fit: cover; height: 100%;" alt="种植环境记录">
+              <div class="card-body d-flex flex-column justify-content-center align-items-center position-absolute top-0 start-0 w-100 h-100 text-white" style="background: rgba(0, 0, 0, 0.3);">
+                  <h5 class="card-title mb-3">种植环境记录</h5>
+                  <p class="card-text small text-center" style="color: white;">海拔3000米以上，无污染环境</p>
+              </div>
+          </div>
+      </div>
+      <div class="col col-wider" style="width: 40%;">
+          <div class="card h-100 bg-light position-relative">
+              <img src="../img/图2.jpg" class="card-img-top" style="object-fit: cover; height: 100%;" alt="生长过程监控">
+              <div class="card-body d-flex flex-column justify-content-center align-items-center position-absolute top-0 start-0 w-100 h-100 text-white" style="background: rgba(0, 0, 0, 0.3);">
+                  <h5 class="card-title mb-3">生长过程监控</h5>
+                  <p class="card-text small text-center" style="color: white;">真实记录生长环境和天气数据</p>
+              </div>
+          </div>
+      </div>
+      <div class="col-custom" style="width: 20%;">
+          <div class="card h-100 bg-light position-relative">
+              <img src="../img/图3.jpg" class="card-img-top" style="object-fit: cover; height: 100%;" alt="采摘与加工">
+              <div class="card-body d-flex flex-column justify-content-center align-items-center position-absolute top-0 start-0 w-100 h-100 text-white" style="background: rgba(0, 0, 0, 0.3);">
+                  <h5 class="card-title mb-3">采摘与加工</h5>
+                  <p class="card-text small text-center" style="color: white;">传统工艺与现代科技的结合</p>
+              </div>
+          </div>
+      </div>
+      <div class="col-custom" style="width: 20%;">
+          <div class="card h-100 bg-light position-relative">
+              <img src="../img/图4.jpg" class="card-img-top" style="object-fit: cover; height: 100%;" alt="物流与配送">
+              <div class="card-body d-flex flex-column justify-content-center align-items-center position-absolute top-0 start-0 w-100 h-100 text-white" style="background: rgba(0, 0, 0, 0.3);">
+                  <h5 class="card-title mb-3">物流与配送</h5>
+                  <p class="card-text small text-center" style="color: white;">每一步流转都记录在区块链上</p>
+              </div>
+          </div>
+      </div>
+  </div>
+    <div class="row justify-content-center mt-5">
+        <a href="blockchain-trace.html" class="btn btn-primary">探索溯源系统</a>
+    </div>
+</div>
+
+  <!-- 精选产品 -->
+  <div class="container mt-5 pt-3">
+    <h2 class="text-center fw-bold mb-1">精选特产</h2>
+    <p class="text-center text-muted mb-5">每一个产品都经过精心挑选，区块链技术保证品质</p>
+    
+    <div class="product-grid">
+      <!-- 产品1 -->
+      <div class="card">
+        <div style="position: relative;">
+          <span class="blockchain-badge" style="position: absolute; top: 10px; left: 10px; color:  rgb(241, 89, 29);">
+            <i class="ri-link-m"></i> 区块链认证
+          </span>
+          <img src="../img/百香果.jpg" 
+               alt="百香果" class="card-img">
+        </div>
+        <div class="card-body">
+          <h5 class="card-title">黄金百香果</h5>
+          <p class="card-text">大自然之果‘口感之魂’匠心之选</p>
+          <div class="d-flex justify-content-between align-items-center">
+            <span class="fw-bold text-primary">¥30.00</span>
+            <a href="product-detail.html" class="btn btn-sm btn-outline">查看详情</a>
+          </div>
+        </div>
+      </div>
+      
+      <!-- 产品2 -->
+      <div class="card">
+        <div style="position: relative;">
+          <span class="blockchain-badge" style="position: absolute; top: 10px; left: 10px; color:  rgb(241, 89, 29);">
+            <i class="ri-link-m"></i> 区块链认证
+          </span>
+          <img src="../img/玉米.jpg" 
+               alt="农产品糕" class="card-img">
+        </div>
+        <div class="card-body">
+          <h5 class="card-title">玉米</h5>
+          <p class="card-text">禾本科一年生草本植物，籽粒可食用，营养丰富。</p>
+          <div class="d-flex justify-content-between align-items-center">
+            <span class="fw-bold text-primary">¥12.00</span>
+            <a href="product-detail.html" class="btn btn-sm btn-outline">查看详情</a>
+          </div>
+        </div>
+      </div>
+      
+      <!-- 产品3 -->
+      <div class="card">
+        <div style="position: relative;">
+          <span class="blockchain-badge" style="position: absolute; top: 10px; left: 10px; color:  rgb(241, 89, 29);">
+            <i class="ri-link-m"></i> 区块链认证
+          </span>
+          <img src="../img/番茄.jpg" 
+               alt="农产品冻" class="card-img">
+        </div>
+        <div class="card-body">
+          <h5 class="card-title">番茄</h5>
+          <p class="card-text">酸甜多汁营养佳，蔬果两用人人夸。</p>
+          <div class="d-flex justify-content-between align-items-center">
+            <span class="fw-bold text-primary">¥8.00</span>
+            <a href="product-detail.html" class="btn btn-sm btn-outline">查看详情</a>
+          </div>
+        </div>
+      </div>
+      
+      <!-- 产品4 -->
+      <div class="card">
+        <div style="position: relative;">
+          <span class="blockchain-badge" style="position: absolute; top: 10px; left: 10px; color:  rgb(241, 89, 29);">
+            <i class="ri-link-m"></i> 区块链认证
+          </span>
+          <img src="../img/芒果.jpg" 
+               alt="农产品冻" class="card-img">
+        </div>
+        <div class="card-body">
+          <h5 class="card-title">芒果</h5>
+          <p class="card-text">热带水果芒果，香甜多汁，营养丰富品种多。</p>
+          <div class="d-flex justify-content-between align-items-center">
+            <span class="fw-bold text-primary">¥28.00</span>
+            <a href="product-detail.html" class="btn btn-sm btn-outline">查看详情</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="text-center mt-4">
+      <a href="products.html" class="btn btn-primary">查看全部产品</a>
+    </div>
+  </div>
+
+  <!-- 购买流程 -->
+  <div class="container mt-5 py-3">
+    <h2 class="text-center fw-bold mb-5">购买流程</h2>
+    
+    <div class="row">
+      <div class="col-md-3 text-center mb-4">
+        <div class="bg-light p-4 rounded-circle mx-auto" style="width: 100px; height: 100px; display: flex; align-items: center; justify-content: center;">
+          <i class="ri-user-add-line" style="font-size: 36px; color: var(--primary-color);"></i>
+        </div>
+        <h5 class="mt-3">注册/登录账户</h5>
+        <p class="text-muted small">创建您的区块链钱包身份</p>
+      </div>
+      <div class="col-md-3 text-center mb-4">
+        <div class="bg-light p-4 rounded-circle mx-auto" style="width: 100px; height: 100px; display: flex; align-items: center; justify-content: center;">
+          <i class="ri-shopping-basket-2-line" style="font-size: 36px; color: var(--primary-color);"></i>
+        </div>
+        <h5 class="mt-3">选择心仪商品</h5>
+        <p class="text-muted small">查看产品详情和溯源信息</p>
+      </div>
+      <div class="col-md-3 text-center mb-4">
+        <div class="bg-light p-4 rounded-circle mx-auto" style="width: 100px; height: 100px; display: flex; align-items: center; justify-content: center;">
+          <i class="ri-secure-payment-line" style="font-size: 36px; color: var(--primary-color);"></i>
+        </div>
+        <h5 class="mt-3">区块链支付</h5>
+        <p class="text-muted small">安全、透明的交易记录</p>
+      </div>
+      <div class="col-md-3 text-center mb-4">
+        <div class="bg-light p-4 rounded-circle mx-auto" style="width: 100px; height: 100px; display: flex; align-items: center; justify-content: center;">
+          <i class="ri-truck-line" style="font-size: 36px; color: var(--primary-color);"></i>
+        </div>
+        <h5 class="mt-3">物流跟踪</h5>
+        <p class="text-muted small">全程区块链记录配送过程</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 用户评价 -->
+  <div class="container mt-5 pt-2 pb-5">
+    <h2 class="text-center fw-bold mb-1">用户评价</h2>
+    <p class="text-center text-muted mb-5">来自真实用户的购买体验</p>
+    
+    <div class="row">
+      <div class="col-md-4 mb-4">
+        <div class="card h-100 p-4">
+          <div class="d-flex align-items-center mb-3">
+            <img src="../img/用户1.jpg" class="rounded-circle me-3" width="50" height="50" alt="用户头像">
+            <div>
+              <h5 class="m-0">张女士</h5>
+              <div class="text-warning">
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+              </div>
+            </div>
+          </div>
+          <p class="mb-2">农产品的品质非常好，口感甜脆，而且通过区块链可以查到整个生产过程，让人很放心。包装也很精美，送人自用两相宜。</p>
+          <p class="text-muted small m-0">购买了: 有机农产品</p>
+        </div>
+      </div>
+      
+      <div class="col-md-4 mb-4">
+        <div class="card h-100 p-4">
+          <div class="d-flex align-items-center mb-3">
+            <img src="../img/用户2.jpg" class="rounded-circle me-3" width="50" height="50" alt="用户头像">
+            <div>
+              <h5 class="m-0">赵先生</h5>
+              <div class="text-warning">
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-half-fill"></i>
+              </div>
+            </div>
+          </div>
+          <p class="mb-2">第一次用区块链购物，整个过程很流畅。农产品冻特别好吃，和市面上买其他果冻的完全不同，回购了好几次。</p>
+          <p class="text-muted small m-0">购买了: 农产品冻礼盒</p>
+        </div>
+      </div>
+      
+      <div class="col-md-4 mb-4">
+        <div class="card h-100 p-4">
+          <div class="d-flex align-items-center mb-3">
+            <img src="../img/用户3.jpg" class="rounded-circle me-3" width="50" height="50" alt="用户头像">
+            <div>
+              <h5 class="m-0">李女士</h5>
+              <div class="text-warning">
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+                <i class="ri-star-fill"></i>
+              </div>
+            </div>
+          </div>
+          <p class="mb-2">农产品真的很特别，口感醇厚，清喉润嗓。最喜欢的是可以通过区块链查看整个制作过程，这种透明度很难得。</p>
+          <p class="text-muted small m-0">购买了: 农产品礼盒</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 页脚 -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-section">
+        <h3>农产品交易</h3>
+        <p>致力于通过区块链技术，为每一位消费者提供真实、透明的三亚特产农产品。</p>
+        <div class="mt-3">
+          <a href="#" class="text-white me-3"><i class="ri-wechat-line"></i></a>
+          <a href="#" class="text-white me-3"><i class="ri-weibo-line"></i></a>
+          <a href="#" class="text-white me-3"><i class="ri-instagram-line"></i></a>
+          <a href="#" class="text-white"><i class="ri-twitter-x-line"></i></a>
+        </div>
+      </div>
+      
+      <div class="footer-section">
+        <h3>快速链接</h3>
+        <ul class="footer-links">
+          <li><a href="home.html">首页</a></li>
+          <li><a href="products.html">产品展示</a></li>
+          <li><a href="blockchain-trace.html">溯源系统</a></li>
+          <li><a href="about.html">关于我们</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-section">
+        <h3>客户服务</h3>
+        <ul class="footer-links">
+          <li><a href="#">购买指南</a></li>
+          <li><a href="#">配送方式</a></li>
+          <li><a href="#">支付方式</a></li>
+          <li><a href="#">售后服务</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-section">
+        <h3>联系我们</h3>
+        <ul class="footer-links">
+          <li><i class="ri-map-pin-line me-2"></i> 海南省三亚市</li>
+          <li><i class="ri-phone-line me-2"></i> 400-123-4567</li>
+          <li><i class="ri-mail-line me-2"></i> contact@zanglitrace.com</li>
+        </ul>
+      </div>
+    </div>
+    
+    <div class="container">
+      <div class="copyright">
+        <p>© 2025农产品交易 版权所有 | 基于区块链技术的农产品交易平台</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</body>
+</html> 
